@@ -1,1 +1,1 @@
-{"code": 293, "name": "7.88.0", "apk": "https://aka.doubaocdn.com/s/uUybCZiF8J", "size": 9646009, "notes": "检查更新：三源同查取最高版本号，镜像优先、CDN 缓存停在旧版也能收到提示；到站页车辆列表补齐距本站站数与预计分钟。", "updated": "2026-12-17"}
+{"code": 294, "name": "7.89.0", "apk": "https://aka.doubaocdn.com/s/jYlJiD8dOV", "size": 9646009, "notes": "修复检查更新只在设置页生效的问题：现在打开 App 启动页就会静默比对，有新版自动弹窗。", "updated": "2026-12-17"}
