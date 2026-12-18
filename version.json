@@ -1,1 +1,1 @@
-{"code": 388, "name": "8.41.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.41.0.apk", "size": 16959022, "notes": "桌面小组件的日出日落跟着皮肤分深浅配色，轨道/太阳/云和两端时间不再糊在亮底上；公交：点站名可看这个站所有线路的到站时间（谁先来排最上面）、轨道上已开过的站变淡、守护通知里实时显示还有几站约几分钟。", "updated": "2026-12-19"}
+{"code": 389, "name": "8.41.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.41.1.apk", "size": 16959022, "notes": "右上三枚圆钮在丁香花巷这类浅色皮肤上不再隐身：改成奶白磨砂片 + 明显紫描边 + 最深墨色图标，任何底图上都看得清。", "updated": "2026-12-19"}
