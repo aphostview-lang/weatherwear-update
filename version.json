@@ -1,1 +1,1 @@
-{"code": 376, "name": "8.31.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.31.1.apk", "size": 16909366, "notes": "皮肤名牌不再挡内容：页面一往上滑，“西宁 · 雪豹花海”这块就淡出并让出触摸，滑回顶部再淡回来。", "updated": "2026-12-18"}
+{"code": 377, "name": "8.31.2", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.31.2.apk", "size": 16909366, "notes": "气温曲线修标签重叠：最冷/最暖点的温度和小时合成一行，位置夹在绘图区内，不再和底部刻度叠在一起。", "updated": "2026-12-18"}
