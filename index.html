@@ -256,6 +256,8 @@
   .dl-note{margin-top:12px;font-size:13px;color:#b25000}
   .toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:rgba(29,29,31,.92);color:#fff;font-size:14px;padding:12px 20px;border-radius:14px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;max-width:86vw;text-align:center}
   .toast.show{opacity:1;transform:translate(-50%,0)}
+  .qr-wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .qr-cap{font-size:12.5px;color:var(--dim);text-align:center}
 </style>
 </head>
 <body>
@@ -426,7 +428,7 @@
   <section id="download">
     <div class="wrap">
       <div class="dl-card">
-        <div class="dl-qr"><img src="assets/qr.png" alt="官网二维码"></div>
+        <div class="qr-wrap"><div class="dl-qr"><img src="assets/qr.png" alt="官网二维码，扫码只打开官网，不能下载"></div><span class="qr-cap">扫码只打开官网 · 暂不支持下载</span></div>
         <div>
           <h3>安卓版还在最后准备，下载暂未开放。</h3>
           <p>官网已经上线，下载入口开放后这里会第一时间更新。现在可以先扫码把官网存到手机里，或者把网址 <b>aphostview.ccwu.cc</b> 复制收藏。</p>
