@@ -1,1 +1,1 @@
-{"code": 357, "name": "8.19.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.19.1.apk", "size": 16818962, "notes": "省电第一：后台巡检 30→45 分钟、小组件最多 55 分钟刷一次、查公交按距离放慢（车远 90 秒、车近 15 秒）、弹窗按距离查、电量≤20% 自动进省电；到站提醒改成先震动+先通知，语音出错也不会静默；小组件底图自带圆角，直角屏不再露方角。", "updated": "2026-12-18"}
+{"code": 358, "name": "8.19.2", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.19.2.apk", "size": 16896786, "notes": "小组件底图的圆角直接烘进图片：圆角屏、直角屏都圆，且不再额外传位图（避免小组件一次塞两张位图刷不出来）。含省电第一的全部改动。", "updated": "2026-12-18"}
