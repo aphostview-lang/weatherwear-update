@@ -1,1 +1,1 @@
-{"code": 337, "name": "8.6.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.6.1.apk", "size": 17900306, "notes": "主题列表只留「默认 / 跟随节日 / 四套西宁城市款」，元旦春节元宵端午中秋七夕国庆和 5·29 纪念款不再列出，只在节日当天自动换上，过完自动回默认。", "updated": "2026-12-18"}
+{"code": 338, "name": "8.6.2", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.6.2.apk", "size": 17900306, "notes": "节日日期校验与修正：中秋正日落在国庆 10·1–10·3 里时（2020、2028）改为中秋优先，那天不再显示成国庆第几天；另修正节日款被固定在设置里回不来的问题。", "updated": "2026-12-18"}
