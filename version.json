@@ -1,1 +1,1 @@
-{"code": 336, "name": "8.6.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.6.0.apk", "size": 17896210, "notes": "主题商店式预览：选皮肤前能先看到缩略图；西宁四套（雪豹/丁香/经幡/青海湖）小组件终于跟着换肤；点击音效全部换成 2 秒真实环境音（爆竹、龙舟鼓、虫鸣、经幡、湖水）；纪念款背景图从 2.2MB 压到 168KB，安装包更小、切换更顺。", "updated": "2026-12-18"}
+{"code": 337, "name": "8.6.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.6.1.apk", "size": 17900306, "notes": "主题列表只留「默认 / 跟随节日 / 四套西宁城市款」，元旦春节元宵端午中秋七夕国庆和 5·29 纪念款不再列出，只在节日当天自动换上，过完自动回默认。", "updated": "2026-12-18"}
