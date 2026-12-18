@@ -1,1 +1,1 @@
-{"code": 378, "name": "8.32.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.32.0.apk", "size": 16909366, "notes": "气温走势改成柱状：每根柱子按气温上色，冷柱紫、暖柱橙红，不再是一条线；最冷最暖两根柱子带温度与小时标注。", "updated": "2026-12-18"}
+{"code": 379, "name": "8.32.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.32.1.apk", "size": 16909366, "notes": "早晚高峰两张卡合成一张「通勤时段」：左边早高峰、右边晚高峰，中间一根细线分开，页面不再重复占两块地方。", "updated": "2026-12-18"}
