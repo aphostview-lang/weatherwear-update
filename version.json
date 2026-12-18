@@ -1,1 +1,1 @@
-{"code": 362, "name": "8.22.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.22.0.apk", "size": 16905270, "notes": "UI 四项：标题与正文分出字重层次；数字改等宽，刷新不再左右抖；9.5~11sp 的小字整体上调一档；生活页/路况/地震/设置四页的状态栏底色与图标明暗跟皮肤统一。", "updated": "2026-12-18"}
+{"code": 363, "name": "8.23.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.23.0.apk", "size": 16905270, "notes": "修返回时的发抖：从二级页右滑回首页不再整套重绘（追光进场、皮肤动效不再每次重放，联网和定位等动画走完再跑）；底页回来只做很小位移+淡入；手指按下时先停掉上一次的弹回动画，不再和手势打架。", "updated": "2026-12-18"}
