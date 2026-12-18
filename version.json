@@ -1,1 +1,1 @@
-{"code": 374, "name": "8.30.2", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.30.2.apk", "size": 16909366, "notes": "地震速报卡看清了：卡片底从不透明的 30% 加厚到近实心（浅色皮肤奶白、深色皮肤深底），文字全部改成实色并按皮肤取墨色，不再用 66%~80% 的半透明星色压在花底图上。", "updated": "2026-12-18"}
+{"code": 375, "name": "8.31.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.31.0.apk", "size": 16909366, "notes": "生活页第一张卡换成 24 小时气温曲线：几点最冷、几点回暖一眼看出来，最冷最暖两个点标了温度和时间；下面只留一句结论。", "updated": "2026-12-18"}
