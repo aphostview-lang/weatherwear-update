@@ -1,1 +1,1 @@
-{"code": 392, "name": "8.42.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.42.0.apk", "size": 16959022, "notes": "附近公交六项：收车状态、长时间无车提示、一键步行导航、目的地直达面板、准点画像、2×1候车小组件。", "updated": "2026-12-19"}
+{"code": 393, "name": "8.42.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.42.1.apk", "size": 16959022, "notes": "公交弹窗去掉“强提醒守护中”长提示和“测试接口可能失效”的免责说明，只在底部留一行“数据来源：车来了”。", "updated": "2026-12-19"}
