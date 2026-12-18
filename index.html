@@ -223,6 +223,39 @@
   .listen.loading .txt::after{content:"…"}
   .listen-tip{margin-top:10px !important;font-size:12.5px !important;color:var(--dim) !important;line-height:1.5}
   .sound-note{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--dim)}
+
+  /* ===== 语音播放器 ===== */
+  .player-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .player{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e8e8ed;border-radius:24px;padding:20px 22px;transition:box-shadow .25s,transform .25s,border-color .2s}
+  .player:hover{box-shadow:0 10px 26px rgba(0,0,0,.07);transform:translateY(-2px)}
+  .player.playing{border-color:rgba(0,113,227,.45);box-shadow:0 8px 24px rgba(0,113,227,.12)}
+  .pp{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:none;background:var(--blue);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,transform .15s;padding:0}
+  .pp:hover{background:var(--blue-h)}
+  .pp:active{transform:scale(.94)}
+  .pp span{display:block;width:0;height:0;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #fff;margin-left:3px}
+  .player.playing .pp span{width:13px;height:14px;border:none;margin-left:0;background:
+    linear-gradient(#fff,#fff) left center/4px 100% no-repeat,
+    linear-gradient(#fff,#fff) right center/4px 100% no-repeat}
+  .p-main{flex:1 1 auto;min-width:0}
+  .p-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .p-top b{font-size:16.5px;font-weight:600;letter-spacing:-.01em}
+  .p-time{font-style:normal;font-size:12px;color:var(--dim);flex:0 0 auto;font-variant-numeric:tabular-nums}
+  .p-sub{font-size:13px;color:var(--sub);margin-top:5px;line-height:1.5;overflow:hidden;text-overflow:ellipsis}
+  .p-bar{height:4px;border-radius:2px;background:#e8e8ed;margin-top:12px;overflow:hidden}
+  .p-bar i{display:block;height:100%;width:0;background:var(--blue);border-radius:2px;transition:width .18s linear}
+  @media (max-width:820px){ .player-grid{grid-template-columns:1fr} }
+  @media (max-width:480px){
+    .player{padding:16px 16px;border-radius:20px;gap:13px}
+    .pp{width:42px;height:42px}
+    .p-top b{font-size:15.5px}
+    .p-sub{font-size:12.5px}
+  }
+  /* 下载按钮未开放 */
+  .btn.closed{background:#c7c7cc;box-shadow:none;cursor:not-allowed}
+  .btn.closed:hover{background:#c7c7cc;transform:none}
+  .dl-note{margin-top:12px;font-size:13px;color:#b25000}
+  .toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:rgba(29,29,31,.92);color:#fff;font-size:14px;padding:12px 20px;border-radius:14px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;max-width:86vw;text-align:center}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
 </style>
 </head>
 <body>
@@ -232,6 +265,7 @@
     <a class="brand" href="#top"><img src="assets/icon.png" alt="天气穿搭图标"><span>天气穿搭</span></a>
     <nav class="nav-links" aria-label="页面导航">
       <a href="#features">功能</a>
+      <a href="#voice">试听</a>
       <a href="#gallery">长图</a>
       <a href="#download">下载</a>
       <a href="#changelog">更新</a>
@@ -325,8 +359,54 @@
     </div>
   </section>
 
+
+  <!-- ===== 语音试听 ===== -->
+  <section id="voice" class="band-gray">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">听一段</div>
+        <h2>它说话，是青海的味道。</h2>
+        <p class="lead">点播放听真实播报。天气播报和公交报站是同一个女声、同一套背景垫乐。</p>
+      </div>
+      <div class="player-grid">
+        <div class="player" data-src="assets/audio/weather_day.mp3" data-title="天气播报 · 白天">
+          <button class="pp" type="button" aria-label="播放天气播报白天"><span></span></button>
+          <div class="p-main">
+            <div class="p-top"><b>天气播报 · 白天</b><em class="p-time">0:00</em></div>
+            <div class="p-sub">“青海三江源提醒您……今天白天，城东区小雪，最高零下 3 度。”</div>
+            <div class="p-bar"><i></i></div>
+          </div>
+        </div>
+        <div class="player" data-src="assets/audio/weather_night.mp3" data-title="天气播报 · 夜间">
+          <button class="pp" type="button" aria-label="播放天气播报夜间"><span></span></button>
+          <div class="p-main">
+            <div class="p-top"><b>天气播报 · 夜间</b><em class="p-time">0:00</em></div>
+            <div class="p-sub">日落后只报夜间，片头同样随机换，青海湖、塔尔寺、日月山都可能出现。</div>
+            <div class="p-bar"><i></i></div>
+          </div>
+        </div>
+        <div class="player" data-src="assets/audio/bus_arrive.mp3" data-title="公交 · 到站提醒">
+          <button class="pp" type="button" aria-label="播放公交到站提醒"><span></span></button>
+          <div class="p-main">
+            <div class="p-top"><b>公交 · 到站提醒</b><em class="p-time">0:00</em></div>
+            <div class="p-sub">“叮咚——”之后开始报站，车快到你那一站时会提前喊。</div>
+            <div class="p-bar"><i></i></div>
+          </div>
+        </div>
+        <div class="player" data-src="assets/audio/bus_off.mp3" data-title="公交 · 下车提醒">
+          <button class="pp" type="button" aria-label="播放公交下车提醒"><span></span></button>
+          <div class="p-main">
+            <div class="p-top"><b>公交 · 下车提醒</b><em class="p-time">0:00</em></div>
+            <div class="p-sub">选好下车站，快到站时提醒你该下车，不用一直盯着手机。</div>
+            <div class="p-bar"><i></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== 海报 ===== -->
-  <section id="gallery" class="band-gray">
+  <section id="gallery">
     <div class="wrap">
       <div class="sec-head">
         <div class="kicker">长图看懂</div>
@@ -346,18 +426,18 @@
   <section id="download">
     <div class="wrap">
       <div class="dl-card">
-        <div class="dl-qr"><img src="assets/qr.png" alt="下载二维码"></div>
+        <div class="dl-qr"><img src="assets/qr.png" alt="官网二维码"></div>
         <div>
-          <h3>扫码或点按钮，直接下载。</h3>
-          <p>安卓手机专用安装包（APK）。如果是在微信里打开，点右上角“…”选择“在浏览器打开”再下载。</p>
+          <h3>安卓版还在最后准备，下载暂未开放。</h3>
+          <p>官网已经上线，下载入口开放后这里会第一时间更新。现在可以先扫码把官网存到手机里，或者把网址 <b>aphostview.ccwu.cc</b> 复制收藏。</p>
           <div class="dl-actions">
-            <a class="btn" href="https://aka.doubaocdn.com/s/cUdXANMgsV" rel="noopener">下载安卓安装包 v7.96.8</a>
-            <span class="dl-ver">versionCode 310 · 约 12 MB · 2026-12-18</span>
+            <a class="btn closed" role="button">下载暂未开放</a>
+            <span class="dl-ver">当前版本 v7.96.8 · 约 12 MB</span>
           </div>
         </div>
       </div>
       <div class="tips">
-        <div class="tip"><b>1. 允许安装</b>系统提示“未知来源应用 / 风险应用”时，选“允许安装 / 继续安装”。</div>
+        <div class="tip"><b>1. 下载还没开放</b>开放后这里会换成下载按钮，安装时选“允许安装 / 继续安装”。</div>
         <div class="tip"><b>2. 只支持安卓</b>iPhone 暂时用不了；安卓手机下载后直接打开安装即可。</div>
         <div class="tip"><b>3. 有问题这样反馈</b>在小红书或公众号评论区留言，看到都会回。</div>
       </div>
@@ -489,6 +569,54 @@
   document.body.appendChild(toTop);
   toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'}); });
   onScroll();
+
+  // 试听提示
+  var toast = document.createElement('div'); toast.className='toast'; document.body.appendChild(toast);
+  var toastT = null;
+  function tip(msg){ toast.textContent = msg; toast.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(function(){ toast.classList.remove('show'); }, 2200); }
+
+  // 大播放器
+  (function(){
+    var cur = null, aud = new Audio(); aud.preload='none';
+    function fmt(t){ if(!isFinite(t)) t=0; var m=Math.floor(t/60), sec=Math.floor(t%60); return m+':'+(sec<10?'0':'')+sec; }
+    function reset(el){ if(!el) return; el.classList.remove('playing'); el.querySelector('.p-bar i').style.width='0%'; el.querySelector('.p-time').textContent='0:00'; el.querySelector('.pp').setAttribute('aria-label','播放'+(el.dataset.title||'')); }
+    function stop(){ try{ aud.pause(); }catch(e){} reset(cur); cur=null; }
+    document.querySelectorAll('.player').forEach(function(el){
+      el.querySelector('.pp').addEventListener('click', function(e){
+        e.stopPropagation();
+        if(cur === el){ if(aud.paused){ aud.play(); el.classList.add('playing'); } else { aud.pause(); el.classList.remove('playing'); } return; }
+        stop();
+        cur = el;
+        aud.src = el.dataset.src;
+        el.classList.add('playing');
+        var pr = aud.play(); if(pr && pr.catch) pr.catch(function(){ tip('这段没播出来，稍后再试'); stop(); });
+      });
+      el.querySelector('.p-bar').addEventListener('click', function(ev){
+        if(cur !== el || !isFinite(aud.duration)) return;
+        var r = this.getBoundingClientRect(); aud.currentTime = (ev.clientX - r.left) / r.width * aud.duration;
+      });
+    });
+    aud.addEventListener('timeupdate', function(){
+      if(!cur || !isFinite(aud.duration) || !aud.duration) return;
+      cur.querySelector('.p-bar i').style.width = (aud.currentTime/aud.duration*100).toFixed(1)+'%';
+      cur.querySelector('.p-time').textContent = fmt(aud.currentTime)+' / '+fmt(aud.duration);
+    });
+    aud.addEventListener('ended', function(){ var el = cur; stop(); if(el) el.querySelector('.p-time').textContent = fmt(aud.duration); });
+    aud.addEventListener('pause', function(){ if(cur) cur.classList.remove('playing'); });
+    aud.addEventListener('playing', function(){ if(cur) cur.classList.add('playing'); });
+    var bigAud = aud;
+    window.__bigStop = stop;
+  })();
+
+  // 下载暂未开放
+  document.querySelectorAll('a.btn, a.nav-cta').forEach(function(a){
+    if(/doubaocdn|\.apk/i.test(a.getAttribute('href')||'')){
+      a.classList.add('closed');
+      a.setAttribute('role','button');
+      a.removeAttribute('href');
+      a.addEventListener('click', function(e){ e.preventDefault(); tip('下载暂未开放，开放了会在这里通知'); });
+    }
+  });
 
   // 语音试听
   var player = new Audio();
