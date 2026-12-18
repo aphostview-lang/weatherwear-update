@@ -1,1 +1,1 @@
-{"code": 369, "name": "8.28.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.28.1.apk", "size": 16905270, "notes": "右滑返回真正修好了：滑开露出的是上一层页面的画面（不再是窗口底色），拖动不再变暗泛白，松手也不再闪回原位。另补：快照按皮肤分开存、无底衬时不做跟手平移、按下即归位。", "updated": "2026-12-18"}
+{"code": 370, "name": "8.29.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.29.0.apk", "size": 16909366, "notes": "字更清楚了：半透明的次级文字抬到 85%（浅色皮肤直接改成实色，层次靠颜色深浅而不是透明度），浅色系文字加一圈极淡柔影，压在亮色图片上也不会糊。", "updated": "2026-12-18"}
