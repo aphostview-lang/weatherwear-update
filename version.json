@@ -1,1 +1,1 @@
-{"code": 340, "name": "8.6.4", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.6.4.apk", "size": 17900306, "notes": "顶部地名与「区名·实时更新·几分钟前」这一整块区域彻底不出主题点击音；所有主题（节日、限定、城市款）的点击音整体再压小一半左右。", "updated": "2026-12-18"}
+{"code": 341, "name": "8.6.5", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.6.5.apk", "size": 17900306, "notes": "右上三枚圆钮（气象预警 / 收藏 / 设置）也划进静音区，点它们只剩按钮自己的反馈，不再叠主题点击音。", "updated": "2026-12-18"}
