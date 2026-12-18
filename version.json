@@ -1,1 +1,1 @@
-{"code": 399, "name": "8.43.5", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.43.5.apk", "size": 16971610, "notes": "公交弹窗按钮统一：上行/下行两枚方向钮等宽（各占一半）、右侧切换钮改成 36dp 方块；上车/下车提醒两枚也是等宽等高 36dp，字号 12sp 居中。配色未改。", "updated": "2026-12-19"}
+{"code": 400, "name": "8.43.6", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.43.6.apk", "size": 16971610, "notes": "删掉多余的 ⇅ 换向小按钮（上行/下行两枚已有）；公交弹窗字号整体收小一号：站名 23→18、首末班/摘要/提醒文字 10sp、更新时间 9sp、轨道提示 10sp。", "updated": "2026-12-19"}
