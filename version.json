@@ -1,1 +1,1 @@
-{"code": 370, "name": "8.29.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.29.0.apk", "size": 16909366, "notes": "字更清楚了：半透明的次级文字抬到 85%（浅色皮肤直接改成实色，层次靠颜色深浅而不是透明度），浅色系文字加一圈极淡柔影，压在亮色图片上也不会糊。", "updated": "2026-12-18"}
+{"code": 371, "name": "8.29.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.29.1.apk", "size": 16905270, "notes": "修切回默认皮肤后旧皮肤残留：换肤后返回首页时不再走“快速返回”省略分支，动态层、卡片配色、呼吸动效一起同步回默认；背景缓存键也强制重建。", "updated": "2026-12-18"}
