@@ -1,1 +1,1 @@
-{"code": 375, "name": "8.31.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.31.0.apk", "size": 16909366, "notes": "生活页第一张卡换成 24 小时气温曲线：几点最冷、几点回暖一眼看出来，最冷最暖两个点标了温度和时间；下面只留一句结论。", "updated": "2026-12-18"}
+{"code": 376, "name": "8.31.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.31.1.apk", "size": 16909366, "notes": "皮肤名牌不再挡内容：页面一往上滑，“西宁 · 雪豹花海”这块就淡出并让出触摸，滑回顶部再淡回来。", "updated": "2026-12-18"}
