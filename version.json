@@ -1,1 +1,1 @@
-{"code": 396, "name": "8.43.2", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.43.2.apk", "size": 16971610, "notes": "轨道上的公交车底下加了车牌号小牌，一眼认出是哪辆车；车轮转动、车头光晕、到站滑动动画全部保留未改。", "updated": "2026-12-19"}
+{"code": 398, "name": "8.43.4", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.43.4.apk", "size": 16971610, "notes": "轨道整体缩小一档：站距从 56–120dp 收到 34–64dp、站名上下错行、字号 9.5dp、车和车牌同比缩小，一屏能看到前后三站；打开自动把车居中。车轮转动、车头光晕、站间滑动动画原样保留。", "updated": "2026-12-19"}
