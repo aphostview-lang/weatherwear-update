@@ -1,1 +1,1 @@
-{"code": 395, "name": "8.43.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.43.1.apk", "size": 16971610, "notes": "附近公交卡片默认只露最近 3 个站，第 4 个起折进「展开全部 6 个站」，点开滑出、可收起；首页省下约 170dp。", "updated": "2026-12-19"}
+{"code": 396, "name": "8.43.2", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.43.2.apk", "size": 16971610, "notes": "轨道上的公交车底下加了车牌号小牌，一眼认出是哪辆车；车轮转动、车头光晕、到站滑动动画全部保留未改。", "updated": "2026-12-19"}
