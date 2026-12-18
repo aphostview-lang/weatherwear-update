@@ -1,1 +1,1 @@
-{"code": 389, "name": "8.41.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.41.1.apk", "size": 16959022, "notes": "右上三枚圆钮在丁香花巷这类浅色皮肤上不再隐身：改成奶白磨砂片 + 明显紫描边 + 最深墨色图标，任何底图上都看得清。", "updated": "2026-12-19"}
+{"code": 390, "name": "8.41.2", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.41.2.apk", "size": 16959022, "notes": "全量查 bug 修四处：宽版小组件日出轨道也跟着皮肤明暗、「此站所有车」重排不再串线、公交轨道已过站分界用车的当前位置、详情页观测时间 HH:mm 分支被错缩进。", "updated": "2026-12-19"}
