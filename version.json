@@ -1,1 +1,1 @@
-{"code": 341, "name": "8.6.5", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.6.5.apk", "size": 17900306, "notes": "右上三枚圆钮（气象预警 / 收藏 / 设置）也划进静音区，点它们只剩按钮自己的反馈，不再叠主题点击音。", "updated": "2026-12-18"}
+{"code": 342, "name": "8.7.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.7.0.apk", "size": 16778002, "notes": "公交提醒与天气播报不再同时开口（公交优先，天气播报让位）；主题列表长按可看整屏大图；皮肤图统一瘦身，安装包从 19MB 降到 16MB；小组件点击进来会自检并同步主题；新增「节日换肤预告」，节日前一晚提一句。", "updated": "2026-12-18"}
