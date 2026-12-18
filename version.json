@@ -1,1 +1,1 @@
-{"code": 385, "name": "8.38.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.38.0.apk", "size": 16954926, "notes": "按耗电清单修了三处：远站不再锁 CPU（只有 2 站内才持锁）、夜里公交轮询降到 3 分钟、皮肤视差传感器 50Hz 降到 16Hz。", "updated": "2026-12-19"}
+{"code": 386, "name": "8.39.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.39.0.apk", "size": 16954926, "notes": "视觉尺度统一：字号收成 7 档（原来 27 种）、圆角收成 10/14/20 三级（原来 8 种）、卡片描边统一 1dp 且透明度压在 40~55%（原来最高 85%），首页大温度不受影响。", "updated": "2026-12-19"}
