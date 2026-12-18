@@ -1,1 +1,1 @@
-{"code": 365, "name": "8.25.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.25.0.apk", "size": 16905270, "notes": "右滑返回去掉第二段滑出动画：松手即返回，不再“滑一次又自己补一遍”。默认也不跟手了，页面完全不动，最省心；想跟手可在设置里打开。", "updated": "2026-12-18"}
+{"code": 366, "name": "8.26.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.26.0.apk", "size": 16905270, "notes": "右滑返回恢复跟手，但只走一段：手指拖到哪页就在哪，松手顺着手指继续滑出去，滑完直接收尾，不再叠第二个动画、也不会闪。整页拖动期间挂硬件层，不撕残影。", "updated": "2026-12-18"}
