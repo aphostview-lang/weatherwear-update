@@ -1,1 +1,1 @@
-{"code": 383, "name": "8.36.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.36.0.apk", "size": 16913772, "notes": "设置页按使用频率重排成六组：天气与地区／穿搭与皮肤／提醒与播报／显示与动效／权限与后台／存储·诊断·关于；只读行变淡、危险项标红、版本与检查更新合并。", "updated": "2026-12-18"}
+{"code": 384, "name": "8.37.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.37.0.apk", "size": 16954926, "notes": "公交站名播报整理：补录武警医院/时代大道奉青路口两站女声，修好香格里拉砖厂路西口念错；站名查表加容错（多带“站/站台/临时站”也认得出）；系统语音回退不再念“站台站台”；两条播报挨太近不再被吞。", "updated": "2026-12-19"}
