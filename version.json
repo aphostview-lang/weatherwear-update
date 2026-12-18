@@ -1,1 +1,1 @@
-{"code": 338, "name": "8.6.2", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.6.2.apk", "size": 17900306, "notes": "节日日期校验与修正：中秋正日落在国庆 10·1–10·3 里时（2020、2028）改为中秋优先，那天不再显示成国庆第几天；另修正节日款被固定在设置里回不来的问题。", "updated": "2026-12-18"}
+{"code": 339, "name": "8.6.3", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.6.3.apk", "size": 17900306, "notes": "修好了声音打架：主题点击音只在点空白处响，点地名（天气播报）、点按钮卡片、以及正在播报时都不再叠音。", "updated": "2026-12-18"}
