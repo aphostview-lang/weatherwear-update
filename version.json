@@ -1,1 +1,1 @@
-{"code": 372, "name": "8.30.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.30.0.apk", "size": 16909366, "notes": "皮肤里的字更清楚：浅色皮肤不再用那种半调的棕/灰色字，统一压深到接近墨色（保留一点色相），压在暖色天空、红墙上也看得清；深色皮肤的白字统一提到 90% 不透明。", "updated": "2026-12-18"}
+{"code": 373, "name": "8.30.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.30.1.apk", "size": 16909366, "notes": "去掉浅色皮肤上文字外那层白色光晕（7dp 白发光），地名和“实时更新”那行后面不再像垫了一块毛玻璃；深色皮肤保留一层很窄的暗影。", "updated": "2026-12-18"}
