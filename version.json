@@ -1,1 +1,1 @@
-{"code": 366, "name": "8.26.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.26.0.apk", "size": 16905270, "notes": "右滑返回恢复跟手，但只走一段：手指拖到哪页就在哪，松手顺着手指继续滑出去，滑完直接收尾，不再叠第二个动画、也不会闪。整页拖动期间挂硬件层，不撕残影。", "updated": "2026-12-18"}
+{"code": 367, "name": "8.27.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.27.0.apk", "size": 16905270, "notes": "修右滑返回时露出来的黑底：窗口底色以前是系统默认的纯黑，内容一平移就露一片黑。现在窗口底色跟着皮肤刷成页面同色，滑出去露出的是同色底，不再黑屏。", "updated": "2026-12-18"}
