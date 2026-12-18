@@ -1,1 +1,1 @@
-{"code": 391, "name": "8.41.3", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.41.3.apk", "size": 16959022, "notes": "字号全局最小抬到11sp（组件内按固定尺寸只抬到10sp）；设置页在系统通知被关时第一行直接提示并可跳转打开；开机广播加 action 校验。", "updated": "2026-12-19"}
+{"code": 392, "name": "8.42.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.42.0.apk", "size": 16959022, "notes": "附近公交六项：收车状态、长时间无车提示、一键步行导航、目的地直达面板、准点画像、2×1候车小组件。", "updated": "2026-12-19"}
