@@ -1,1 +1,1 @@
-{"code": 382, "name": "8.35.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.35.0.apk", "size": 16913772, "notes": "默认主题下右上三枚圆钮改成毛玻璃：淡白膜+上亮下暗柔光+细高光边；换皮肤时仍跟皮肤主题色走。", "updated": "2026-12-18"}
+{"code": 383, "name": "8.36.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.36.0.apk", "size": 16913772, "notes": "设置页按使用频率重排成六组：天气与地区／穿搭与皮肤／提醒与播报／显示与动效／权限与后台／存储·诊断·关于；只读行变淡、危险项标红、版本与检查更新合并。", "updated": "2026-12-18"}
