@@ -1,1 +1,1 @@
-{"code": 400, "name": "8.43.6", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.43.6.apk", "size": 16971610, "notes": "删掉多余的 ⇅ 换向小按钮（上行/下行两枚已有）；公交弹窗字号整体收小一号：站名 23→18、首末班/摘要/提醒文字 10sp、更新时间 9sp、轨道提示 10sp。", "updated": "2026-12-19"}
+{"code": 401, "name": "8.44.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.44.0.apk", "size": 16971610, "notes": "设了目的地后：能直达的线路牌前打绿勾、确认不到的变淡；每个附近站的站名右侧显示「N 直达」小标，一眼看出从哪上车。", "updated": "2026-12-19"}
