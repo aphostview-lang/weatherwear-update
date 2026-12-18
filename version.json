@@ -1,1 +1,1 @@
-{"code": 363, "name": "8.23.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.23.0.apk", "size": 16905270, "notes": "修返回时的发抖：从二级页右滑回首页不再整套重绘（追光进场、皮肤动效不再每次重放，联网和定位等动画走完再跑）；底页回来只做很小位移+淡入；手指按下时先停掉上一次的弹回动画，不再和手势打架。", "updated": "2026-12-18"}
+{"code": 364, "name": "8.24.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.24.0.apk", "size": 16905270, "notes": "修右滑返回时的画面重影：跟手移动改成只动内容层并挂硬件层（整块走，不再一边移动一边局部重绘）；状态栏也不再跟着晃。另加开关「右滑返回 · 页面对着手走」，关掉后只认手势、画面不动，个别机型彻底不花。", "updated": "2026-12-18"}
