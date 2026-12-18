@@ -1,1 +1,1 @@
-{"code": 387, "name": "8.40.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.40.0.apk", "size": 16954926, "notes": "日出日落卡：浅色/图片皮肤下换成深墨轨道与深琥珀光，云后垫暗底，日出/日落小标与说明按皮肤染墨，两端太阳/月亮图标也跟着皮肤走，不再糊在亮底里。", "updated": "2026-12-19"}
+{"code": 388, "name": "8.41.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.41.0.apk", "size": 16959022, "notes": "桌面小组件的日出日落跟着皮肤分深浅配色，轨道/太阳/云和两端时间不再糊在亮底上；公交：点站名可看这个站所有线路的到站时间（谁先来排最上面）、轨道上已开过的站变淡、守护通知里实时显示还有几站约几分钟。", "updated": "2026-12-19"}
