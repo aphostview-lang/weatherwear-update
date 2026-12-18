@@ -1,1 +1,1 @@
-{"code": 373, "name": "8.30.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.30.1.apk", "size": 16909366, "notes": "去掉浅色皮肤上文字外那层白色光晕（7dp 白发光），地名和“实时更新”那行后面不再像垫了一块毛玻璃；深色皮肤保留一层很窄的暗影。", "updated": "2026-12-18"}
+{"code": 374, "name": "8.30.2", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.30.2.apk", "size": 16909366, "notes": "地震速报卡看清了：卡片底从不透明的 30% 加厚到近实心（浅色皮肤奶白、深色皮肤深底），文字全部改成实色并按皮肤取墨色，不再用 66%~80% 的半透明星色压在花底图上。", "updated": "2026-12-18"}
