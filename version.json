@@ -1,1 +1,1 @@
-{"code": 393, "name": "8.42.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.42.1.apk", "size": 16959022, "notes": "公交弹窗去掉“强提醒守护中”长提示和“测试接口可能失效”的免责说明，只在底部留一行“数据来源：车来了”。", "updated": "2026-12-19"}
+{"code": 394, "name": "8.43.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.43.0.apk", "size": 16971610, "notes": "附近公交站点行重排：上行站名与距离右对齐不再截断，线路牌统一 26dp 高/12sp 字、超出收成 +N，导航改成 26dp 圆钮贴右，行高统一 72dp 并加细分隔线。", "updated": "2026-12-19"}
