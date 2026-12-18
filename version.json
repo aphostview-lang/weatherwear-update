@@ -1,1 +1,1 @@
-{"code": 401, "name": "8.44.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.44.0.apk", "size": 16971610, "notes": "设了目的地后：能直达的线路牌前打绿勾、确认不到的变淡；每个附近站的站名右侧显示「N 直达」小标，一眼看出从哪上车。", "updated": "2026-12-19"}
+{"code": 402, "name": "8.44.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.44.1.apk", "size": 16967514, "notes": "删掉「设目的地·直达线路」整块面板及其配套标记；顺手修了两处：轨道上上车/下车站的站名会压住相邻站名、轨道绘制每帧新建对象（60fps 常驻）。Lint 0 error。", "updated": "2026-12-19"}
