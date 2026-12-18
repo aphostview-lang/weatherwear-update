@@ -1,1 +1,1 @@
-{"code": 364, "name": "8.24.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.24.0.apk", "size": 16905270, "notes": "修右滑返回时的画面重影：跟手移动改成只动内容层并挂硬件层（整块走，不再一边移动一边局部重绘）；状态栏也不再跟着晃。另加开关「右滑返回 · 页面对着手走」，关掉后只认手势、画面不动，个别机型彻底不花。", "updated": "2026-12-18"}
+{"code": 365, "name": "8.25.0", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.25.0.apk", "size": 16905270, "notes": "右滑返回去掉第二段滑出动画：松手即返回，不再“滑一次又自己补一遍”。默认也不跟手了，页面完全不动，最省心；想跟手可在设置里打开。", "updated": "2026-12-18"}
