@@ -1,9 +1,9 @@
 {
- "code": 454,
- "name": "8.61.1",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.61.1.apk",
+ "code": 455,
+ "name": "8.62.0",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.62.0.apk",
  "size": 31045265,
- "notes": "修城市管理删不掉：原来删掉正在看的那座城，页面会把它当成“当前城市”又自动补回来，看着像没删。现在删了就是删了；删的正好是当前城市时，会顺手切回手机定位。顺便把长地名自动降字号，温度不会再被“四川省广元市利州区”这种长名字挤出屏幕。",
+ "notes": "全主题看得清：默认主题的卡片从 40% 白玻璃改成深墨实底、字给纯白；七套节日款、纪念款卡片提到 80% 并把亮彩色压暗，卡通四套改成 92% 奶白实卡配深字，字一律不透明；逐小时条、主天气图标也换了衬底；13 套主题对比度全部实测 ≥4.5:1。",
  "updated": "2026-12-19",
  "force": true
 }
