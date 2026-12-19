@@ -1,9 +1,9 @@
 {
-  "code": 472,
-  "name": "8.66.1",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.66.1.apk",
+  "code": 473,
+  "name": "8.66.2",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.66.2.apk",
   "size": 31414814,
-  "notes": "① 修「拍一张今日穿搭」报「这张没拍成」：相机原图太大，整张读进内存会当场撑爆，现在改成按需要的尺寸取样读、读不到再等一会儿重试十次，实在拿不到也不只丢一句提示，直接给「从相册选 / 再拍一次」。② 修「未来 7 天」一会儿有一会儿空：这一块改成整块自绘，行高固定一次画完，刷新多少次都不会再出现空一块；读不到新数据就继续用上一次的，不再一阵一阵闪。③ 照片左上角固定压上「陈广PHOTO · 今日新闻」水印，拍照和从相册选的两条路都带，白字后面垫一层淡投影，雪地上也看得清。",
+  "notes": "照片底部的文字区改成缓入渐变：压暗高度从 34% 抬到 42%，中间多垫两级，前四分之一几乎看不出压暗，越往下越实，最后一排字底下才到最深。文字和照片之间不再有一条硬黑带，是慢慢化过去的。",
   "updated": "2026-12-20",
   "force": true
 }
