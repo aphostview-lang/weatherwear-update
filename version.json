@@ -1,9 +1,9 @@
 {
- "code": 439,
- "name": "8.58.0",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.58.0.apk",
+ "code": 440,
+ "name": "8.58.1",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.58.1.apk",
  "size": 27751817,
- "notes": "记得上次提醒的站 8.58.0：候车弹窗的轨道上，这次选的上车站还是绿色实心；上一次提醒过的站用淡黄虚圈标出来，杀后台再打开也还在，一眼知道上回定的是哪。重新选站，新选的照样是绿色。",
+ "notes": "记得上次选的那站 8.58.1：候车弹窗打开时，绿圈会回到上次自己选的那一站，轨道上不加任何额外标记和文字，一眼就知道上回定的是哪。重新点站或切模式，绿圈照常跟着走。",
  "updated": "2026-12-19",
  "force": true
 }
