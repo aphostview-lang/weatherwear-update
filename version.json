@@ -1,9 +1,9 @@
 {
- "code": 446,
- "name": "8.59.2",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.59.2.apk",
- "size": 27755913,
- "notes": "外地（非西宁）线路的站名也能念了：站名没有预录语音时，改用手机自带的语音念站名，片头“某某提醒您”和“请准备上车”仍保留原声。西宁本地线路不受影响，还是原来的音色。",
+ "code": 447,
+ "name": "8.59.3",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.59.3.apk",
+ "size": 31024252,
+ "notes": "省外站名不再用手机自带语音念了：安装包里带了一套同款女声的拼音音节语音包（约1400个读音，全离线），站名按拼音一个字一个字接起来念，音色和其他播报一致；有网时优先用同款女声整句合成，更自然。西宁本地线路不变。",
  "updated": "2026-12-19",
  "force": true
 }
