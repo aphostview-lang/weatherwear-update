@@ -1,8 +1,8 @@
 {
- "code": 429,
- "name": "8.54.0",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.54.0.apk",
+ "code": 430,
+ "name": "8.54.1",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.54.1.apk",
  "size": 27747721,
- "notes": "首页大温度右边那块空天里加上「海拔牌」（方案 A）：山形线标 + 海拔大字 + 地点 + 点一下重测。默认主题是云雾白玻璃；切到任何皮肤（雪豹花海 / 丁香花巷 / 红墙经幡 / 青海湖，以及元旦到国庆和 5·29 纪念等节日款）时，牌子的底色、描边、字色、图标色都取该皮肤自己的配色，不会串色。海拔优先用定位实测值，没有时用天气接口的地形海拔兜底。",
+ "notes": "海拔牌上的「重测」现在是真测：点一下会重新要一个新位置点（最多等 9 秒），拿到带海拔的新坐标就把数字换掉，室内没有定位海拔时用天气接口的地形海拔兜底；不再只是把缓存里的数字再显示一遍。",
  "updated": "2026-12-19"
 }
