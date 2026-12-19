@@ -1,9 +1,9 @@
 {
- "code": 450,
- "name": "8.60.0",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.60.0.apk",
- "size": 31032444,
- "notes": "设置页重做：换成新版安卓那种卡片列表——22dp 大圆角、半透磨砂底、点一下有波纹；每组标题前加小圆图标；开关改成圆角胶囊，拨动有滑动动画；行高和字号重排，一行一件事。分组也从 6 组重划成 7 组：地区与天气、提醒、声音与播报、外观与皮肤、显示与动效、权限与后台、数据与诊断、关于与支持。",
+ "code": 451,
+ "name": "8.60.1",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.60.1.apk",
+ "size": 31036615,
+ "notes": "备用城市搬到首页右上：在预警、收藏、设置那排圆钮里多了一枚「楼群」图标，点开就能填备用城市，不用再进设置。设置页里原来那一行已经撤掉。",
  "updated": "2026-12-19",
  "force": true
 }
