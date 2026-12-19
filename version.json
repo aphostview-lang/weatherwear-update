@@ -1,8 +1,8 @@
 {
- "code": 415,
- "name": "8.51.0",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.51.0.apk",
+ "code": 416,
+ "name": "8.51.1",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.51.1.apk",
  "size": 27595874,
- "notes": "公交播报语音包（增量更新）：站名改名、新增站、新线路的播报片段以后放在服务器上，APP 每 12 小时自动比对一次，有新片段就静默下载，播报时远程片段优先、内置片段兜底——所以以后改站名不用再装新包。音色不变，仍是和 48 路同一位克隆女声，播报格式也不变：片头（…提醒您）→ XX路公交车，即将进站 → 站名 → 请准备上车。设置页新增「公交语音包」一行，可看当前版本与条数，点一下可手动检查。",
+ "notes": "修掉天气图标背后那块淡色方块：原来太阳的动态光晕按 1.75 倍绘制，超出图标自身范围后被控件边界硬切成一个方框。现在光晕收进图标内、边缘自然渐隐，太阳周围干净通透（晴、夜里月亮、雷暴闪光都一并处理）。其余不变：语音包增量更新、全线路同款女声、播报格式照旧。",
  "updated": "2026-12-19"
 }
