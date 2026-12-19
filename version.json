@@ -1,9 +1,9 @@
 {
- "code": 451,
- "name": "8.60.1",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.60.1.apk",
+ "code": 452,
+ "name": "8.60.2",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.60.2.apk",
  "size": 31036615,
- "notes": "备用城市搬到首页右上：在预警、收藏、设置那排圆钮里多了一枚「楼群」图标，点开就能填备用城市，不用再进设置。设置页里原来那一行已经撤掉。",
+ "notes": "右上按钮调整：去掉没用的「收藏穿搭」星标，现在只剩预警铃、备用城市、设置三枚。三枚圆钮都换成厚磨砂玻璃质感（冷灰底膜 + 上亮下渐层 + 亮白高光边 + 内圈暗边），备用城市的图标换成三条横线加一个加号，一眼看出是「添加/换城市」。",
  "updated": "2026-12-19",
  "force": true
 }
