@@ -1,9 +1,9 @@
 {
- "code": 442,
- "name": "8.58.3",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.58.3.apk",
+ "code": 443,
+ "name": "8.58.4",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.58.4.apk",
  "size": 27751817,
- "notes": "公交模块四项修好：一、报完自动收尾，不再隔十几分钟又响一遍，通知和开关一起回到关闭；二、系统闹钟只按最近那辆车设，不再被后面的车覆盖；三、出门提醒的记录单独存放，不再让后台一直 15 秒一轮白耗电；四、后台守护不许用“离我最近的站”顶替，站名对不上就不守错站；另外通知栏不再每 20 秒闪一次。",
+ "notes": "静音也能响：媒体音量被按到 0（看视频、听歌静音）时，播报前自动把音量临时抬到约 40%，24 秒后恢复原来的 0。你自己把音量调过（不是 0）就一律不碰。",
  "updated": "2026-12-19",
  "force": true
 }
