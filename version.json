@@ -1,8 +1,9 @@
 {
- "code": 436,
- "name": "8.56.1",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.56.1.apk",
- "size": 27747721,
- "notes": "强提醒开关 8.56.1：设置页「公交到站强提醒」这一行右侧加了开关，和候车弹窗里的「到站提醒」双向同步：这里打开就续上上次守护的线路/站点，弹窗里打开这里也会变绿；关掉即停止后台守护。后台守护方式没变，仍是前台服务+高优先级通知，强提醒照旧。",
- "updated": "2026-12-19"
+ "code": 437,
+ "name": "8.57.0",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.57.0.apk",
+ "size": 27751817,
+ "notes": "强制更新 8.57.0：以后有新版，打开 App 会直接弹更新框——不能关、不能按返回键，只有「立即更新」；下载校验完自动拉起安装。没新版时安安静静，什么都不弹。装不上的时候可以点「本次跳过」先用着，下次打开还会提醒。",
+ "updated": "2026-12-19",
+ "force": true
 }
