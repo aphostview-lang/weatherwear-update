@@ -1,8 +1,8 @@
 {
- "code": 420,
- "name": "8.52.0",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.52.0.apk",
+ "code": 421,
+ "name": "8.52.1",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.52.1.apk",
  "size": 27595951,
- "notes": "配色提鲜：所有皮肤卡片的不透明度抬高约四成（不再是灰雾感的玻璃），强调色饱和度 +18%、亮度 +6%；默认主题的墨绿底换成更鲜的青绿，卡片底也一起变实。小组件天气图标放大一档（方形 30→40dp、宽版 26→34dp、中号 22→28dp），日期／节气行让出了图标位置不会被压。",
+ "notes": "逐小时那一排降水柱终于看得见了：柱子从 4dp 加宽到 7dp、颜色改成不透明白蓝，槽底改成固定的半透明墨色（不管浅花海还是深底都吃得住），百分比白字加粗并垫了暗底。生活页的 24 小时气温柱也去掉灰调、加了轮廓线，浅底上一根一根数得清。",
  "updated": "2026-12-19"
 }
