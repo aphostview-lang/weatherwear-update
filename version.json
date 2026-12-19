@@ -1,9 +1,9 @@
 {
- "code": 447,
- "name": "8.59.3",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.59.3.apk",
- "size": 31024252,
- "notes": "省外站名不再用手机自带语音念了：安装包里带了一套同款女声的拼音音节语音包（约1400个读音，全离线），站名按拼音一个字一个字接起来念，音色和其他播报一致；有网时优先用同款女声整句合成，更自然。西宁本地线路不变。",
+ "code": 448,
+ "name": "8.59.4",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.59.4.apk",
+ "size": 31028348,
+ "notes": "选地区重做：顶部大搜索框，打字就出结果，不用再点搜索。打「山西」直接列出山西各个市（太原市, 山西省, 中国 这种写法），右边箭头往下钻到区县、乡镇街道；不打字时显示定位城市和热门城市，点一下就能切。",
  "updated": "2026-12-19",
  "force": true
 }
