@@ -1,9 +1,9 @@
 {
- "code": 441,
- "name": "8.58.2",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.58.2.apk",
+ "code": 442,
+ "name": "8.58.3",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.58.3.apk",
  "size": 27751817,
- "notes": "修一个真 bug：上次选的那站绿圈还原回来之后，再点同一个站会被当成“已经是候车站”直接忽略，提醒开关没开、后台也没守护，所以不响。现在点它就会直接开启提醒（开关变绿，提示“已开启到站提醒”）。",
+ "notes": "公交模块四项修好：一、报完自动收尾，不再隔十几分钟又响一遍，通知和开关一起回到关闭；二、系统闹钟只按最近那辆车设，不再被后面的车覆盖；三、出门提醒的记录单独存放，不再让后台一直 15 秒一轮白耗电；四、后台守护不许用“离我最近的站”顶替，站名对不上就不守错站；另外通知栏不再每 20 秒闪一次。",
  "updated": "2026-12-19",
  "force": true
 }
