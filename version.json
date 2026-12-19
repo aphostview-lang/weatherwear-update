@@ -1,9 +1,9 @@
 {
-  "code": 458,
-  "name": "8.63.1",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.63.1.apk",
+  "code": 459,
+  "name": "8.64.0",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.64.0.apk",
   "size": 31049361,
-  "notes": "① 日出日落卡和今日穿搭卡换了位置：现在是 逐小时 → 日出日落 → 今日穿搭 → 出行提示。② 人物的脚改成贴最上面那张卡的上沿，否则日出卡会横着盖住腿和鞋。③ 指标栏让位、落点效果层跟着新的卡片顺序同步。",
+  "notes": "① 皮肤名牌（西宁·丁香花巷那块）从横条改成竖条：贴在屏幕右边缘、三枚圆钮下面那条空里，城市名和皮肤名一个字一行竖着排，不再横在人物头顶。② 竖条统一用主题色描边的圆角牌 + 顶上一朵四瓣小花，边框和花都跟着皮肤配色走。③ 醒目度也提了一档：浅色皮肤用白瓷底压深字，深色皮肤用主题色半透底压亮字。",
   "updated": "2026-12-19",
   "force": true
 }
