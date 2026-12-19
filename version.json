@@ -1,9 +1,9 @@
 {
- "code": 452,
- "name": "8.60.2",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.60.2.apk",
- "size": 31036615,
- "notes": "右上按钮调整：去掉没用的「收藏穿搭」星标，现在只剩预警铃、备用城市、设置三枚。三枚圆钮都换成厚磨砂玻璃质感（冷灰底膜 + 上亮下渐层 + 亮白高光边 + 内圈暗边），备用城市的图标换成三条横线加一个加号，一眼看出是「添加/换城市」。",
+ "code": 453,
+ "name": "8.61.0",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.61.0.apk",
+ "size": 31045265,
+ "notes": "备用城市改成「城市管理」：首页右上那枚圆钮点进去，是黑底的城市列表——第一条是手机定位（带定位小图标），下面是你自己加的城市（带心形）。每张卡显示城市名、当前温度、体感或预警、天气词，正在看的那座城是深蓝渐变卡。点卡片直接切过去，右下绿色加号或顶部搜索框都能加城市，右上角勾选图标进编辑态可以删城市。",
  "updated": "2026-12-19",
  "force": true
 }
