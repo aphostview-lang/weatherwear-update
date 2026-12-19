@@ -1,8 +1,8 @@
 {
- "code": 432,
- "name": "8.54.3",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.54.3.apk",
+ "code": 433,
+ "name": "8.54.4",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.54.4.apk",
  "size": 27747721,
- "notes": "海拔改成「进 App 只测一次」：打开首页静默测一遍并记下数字，之后滑到第二屏再回来、按 HOME 再进来、页面被系统回收重建，都只是把上次的数字写回牌子，不读定位、不发请求，省电。只有你亲手点「重测」才会重新测。",
+ "notes": "冷启动那次测量改成「优先用缓存」：打开 App 时先看手机里 10 分钟内有没有现成的定位点，有就直接用，不再点亮 GPS 等新点；超过 10 分钟、或你亲手点「重测」时才真的定位。切屏回来依旧只还原数字，不测。",
  "updated": "2026-12-19"
 }
