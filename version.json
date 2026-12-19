@@ -1,9 +1,9 @@
 {
-  "code": 474,
-  "name": "8.67.0",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.67.0.apk",
+  "code": 475,
+  "name": "8.67.1",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.67.1.apk",
   "size": 31427419,
-  "notes": "「拍一张今日穿搭」改成 App 自带的拍摄页：取景框里就是真实画面，能看着构图、看表情，不满意当场重拍，不再跳到系统相机、也不会出现一片黑。页面上：左上 ✕ 退出，右上「相册」直接从相册选，中间白色快门拍照，左下「翻转」切前后摄。第一次进会问一次相机权限，允许之后就不再问；不给权限也能继续用相册选图。拍完自动压上日期、天气、穿衣档和左上角的陈广PHOTO水印。",
+  "notes": "「拍一张今日穿搭」换成最稳的一条路：点一下直接打开手机相机（正常的相机界面，画面完整、能放大能重拍），拍完按返回，App 自动弹出相册让你选刚拍的那张，选完立刻压上日期、天气、穿衣档和左上角的陈广PHOTO水印，存进相册。上一版自己做的取景框会出现只铺半边的问题，这一版不再走那个页面。",
   "updated": "2026-12-20",
   "force": true
 }
