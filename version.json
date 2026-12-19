@@ -1,9 +1,9 @@
 {
-  "code": 480,
-  "name": "8.70.1",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.70.1.apk",
+  "code": 481,
+  "name": "8.71.0",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.71.0.apk",
   "size": 31431952,
-  "notes": "修“竖着拍、到相册里变样”：相机把竖拍的画面横着存（宽高是 4096x3072），只在 EXIF 里标一个 90°。以前没读这个标记，等于把横图当竖图去裁，结果只剩中间一条斜着的画面。现在解码时先读 EXIF 把图转正，再按取景比例裁。② 拍照尺寸从 16:9 改回 4:3——16:9 会先把上下切掉，所以你一比就觉得“画面比手机自带相机窄”。现在取景范围跟自带相机一致，成品再按屏幕比例居中裁，跟拍的时候看到的一样。",
+  "notes": "① 成图左下角重排：删掉重复的「陈广PHOTO」那一行（左上水印已经有品牌了），也删掉那根压字的竖线；字体换成 App 同一套 HarmonySans，靠字号和灰度分层——「-20°」放大、「晴」跟在旁边做小字，地点日期中灰，穿衣档和体感更淡。② 详情页右上角加了一枚相机圆钮（在城市和设置中间，同款磨砂底），点一下直接进拍摄页，不用再滑到底部找「拍一张」。",
   "updated": "2026-12-20",
   "force": true
 }
