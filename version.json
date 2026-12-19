@@ -1,8 +1,8 @@
 {
- "code": 421,
- "name": "8.52.1",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.52.1.apk",
+ "code": 422,
+ "name": "8.52.2",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.52.2.apk",
  "size": 27595951,
- "notes": "逐小时那一排降水柱终于看得见了：柱子从 4dp 加宽到 7dp、颜色改成不透明白蓝，槽底改成固定的半透明墨色（不管浅花海还是深底都吃得住），百分比白字加粗并垫了暗底。生活页的 24 小时气温柱也去掉灰调、加了轮廓线，浅底上一根一根数得清。",
+ "notes": "切回「默认·不启用」时，人物上方那块皮肤名牌（“西宁·雪豹花海”）不再残留：牌子样式先回成金色默认款，关闭皮肤时连内容一起清掉，页面滚动也不会再把它淡回来。",
  "updated": "2026-12-19"
 }
