@@ -1,8 +1,8 @@
 {
- "code": 434,
- "name": "8.55.0",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.55.0.apk",
+ "code": 435,
+ "name": "8.56.0",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.56.0.apk",
  "size": 27747721,
- "notes": "体检版 8.55.0：清掉全部代码级告警（旧系统上若干 API 先判断版本再调，避免低版本崩溃风险）；通知渠道改为进程一起来就建好，冷启动被闹钟叫起时也能正常弹通知；天气数据写盘改异步，滑动不再卡一下；城市名/时间的地区化处理做了修正。功能与 8.54.4 一致，没有改动任何界面。",
+ "notes": "到站提醒开关配色 8.56.0：公交候车弹窗右上角「到站提醒」开关之前没套配色，深色卡片上开和关都是灰的。现在关=浅灰滑块+深灰轨+淡白字，开=白滑块+亮绿轨+绿字，一眼能看出状态。其余功能不变。",
  "updated": "2026-12-19"
 }
