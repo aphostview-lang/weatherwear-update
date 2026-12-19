@@ -1,9 +1,9 @@
 {
-  "code": 473,
-  "name": "8.66.2",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.66.2.apk",
-  "size": 31414814,
-  "notes": "照片底部的文字区改成缓入渐变：压暗高度从 34% 抬到 42%，中间多垫两级，前四分之一几乎看不出压暗，越往下越实，最后一排字底下才到最深。文字和照片之间不再有一条硬黑带，是慢慢化过去的。",
+  "code": 474,
+  "name": "8.67.0",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.67.0.apk",
+  "size": 31427419,
+  "notes": "「拍一张今日穿搭」改成 App 自带的拍摄页：取景框里就是真实画面，能看着构图、看表情，不满意当场重拍，不再跳到系统相机、也不会出现一片黑。页面上：左上 ✕ 退出，右上「相册」直接从相册选，中间白色快门拍照，左下「翻转」切前后摄。第一次进会问一次相机权限，允许之后就不再问；不给权限也能继续用相册选图。拍完自动压上日期、天气、穿衣档和左上角的陈广PHOTO水印。",
   "updated": "2026-12-20",
   "force": true
 }
