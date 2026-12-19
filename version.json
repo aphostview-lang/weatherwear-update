@@ -1,9 +1,9 @@
 {
- "code": 444,
- "name": "8.59.0",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.59.0.apk",
+ "code": 445,
+ "name": "8.59.1",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.59.1.apk",
  "size": 27751817,
- "notes": "长按桌面图标多了快捷菜单：公交候车（直接进候车页）、立即刷新、以及守车时的“关掉到站提醒”。注册完如果菜单没马上出现，等一会儿或重启一下桌面就会刷出来。",
+ "notes": "公交数据更跟手：车到跟前时前台刷新从 20 秒压到 12 秒；省电模式原来把公交也拖成 60 秒一跳，现在封顶 30 秒。点通知栏那条“守护中”直接进候车页。另外修了报完收尾可能误关新一轮的小问题。",
  "updated": "2026-12-19",
  "force": true
 }
