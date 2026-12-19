@@ -1,9 +1,9 @@
 {
- "code": 443,
- "name": "8.58.4",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.58.4.apk",
+ "code": 444,
+ "name": "8.59.0",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.59.0.apk",
  "size": 27751817,
- "notes": "静音也能响：媒体音量被按到 0（看视频、听歌静音）时，播报前自动把音量临时抬到约 40%，24 秒后恢复原来的 0。你自己把音量调过（不是 0）就一律不碰。",
+ "notes": "长按桌面图标多了快捷菜单：公交候车（直接进候车页）、立即刷新、以及守车时的“关掉到站提醒”。注册完如果菜单没马上出现，等一会儿或重启一下桌面就会刷出来。",
  "updated": "2026-12-19",
  "force": true
 }
