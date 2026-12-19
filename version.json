@@ -1,9 +1,9 @@
 {
-  "code": 459,
-  "name": "8.64.0",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.64.0.apk",
+  "code": 460,
+  "name": "8.64.1",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.64.1.apk",
   "size": 31049361,
-  "notes": "① 皮肤名牌（西宁·丁香花巷那块）从横条改成竖条：贴在屏幕右边缘、三枚圆钮下面那条空里，城市名和皮肤名一个字一行竖着排，不再横在人物头顶。② 竖条统一用主题色描边的圆角牌 + 顶上一朵四瓣小花，边框和花都跟着皮肤配色走。③ 醒目度也提了一档：浅色皮肤用白瓷底压深字，深色皮肤用主题色半透底压亮字。",
+  "notes": "① 皮肤名牌竖条收窄：宽 31 → 21dp，字号 13 → 12.5sp，行距 17.6 → 15.4dp，圆角 15 → 8dp，从一块胖木牌改成一条细签子，跟横着的时候一个量级。② 竖排时去掉中间的“·”和空格——“西宁 · 丁香花巷”那个点竖着排会单独占一行，中间空一段很难看，现在六个字紧凑到底。③ 整条高度 169 → 约 122dp，位置仍是右边缘、三枚圆钮下面。",
   "updated": "2026-12-19",
   "force": true
 }
