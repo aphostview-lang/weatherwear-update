@@ -1,9 +1,9 @@
 {
- "code": 445,
- "name": "8.59.1",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.59.1.apk",
- "size": 27751817,
- "notes": "公交数据更跟手：车到跟前时前台刷新从 20 秒压到 12 秒；省电模式原来把公交也拖成 60 秒一跳，现在封顶 30 秒。点通知栏那条“守护中”直接进候车页。另外修了报完收尾可能误关新一轮的小问题。",
+ "code": 446,
+ "name": "8.59.2",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.59.2.apk",
+ "size": 27755913,
+ "notes": "外地（非西宁）线路的站名也能念了：站名没有预录语音时，改用手机自带的语音念站名，片头“某某提醒您”和“请准备上车”仍保留原声。西宁本地线路不受影响，还是原来的音色。",
  "updated": "2026-12-19",
  "force": true
 }
