@@ -1,8 +1,8 @@
 {
- "code": 422,
- "name": "8.52.2",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.52.2.apk",
+ "code": 423,
+ "name": "8.52.3",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.52.3.apk",
  "size": 27595951,
- "notes": "切回「默认·不启用」时，人物上方那块皮肤名牌（“西宁·雪豹花海”）不再残留：牌子样式先回成金色默认款，关闭皮肤时连内容一起清掉，页面滚动也不会再把它淡回来。",
+ "notes": "新增「节日主题试穿」开关（设置页和主题列表两处都能开）：打开后元旦到国庆加 5·29 纪念共八套节日款会全部列进主题列表，点一下就能套上看效果；关掉就退回节日自动。顺手把主题列表里「默认」「跟随节日」那两块空灰方块换成了天空渐变缩略图。",
  "updated": "2026-12-19"
 }
