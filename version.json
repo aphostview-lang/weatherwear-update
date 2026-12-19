@@ -1,9 +1,9 @@
 {
- "code": 440,
- "name": "8.58.1",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.58.1.apk",
+ "code": 441,
+ "name": "8.58.2",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.58.2.apk",
  "size": 27751817,
- "notes": "记得上次选的那站 8.58.1：候车弹窗打开时，绿圈会回到上次自己选的那一站，轨道上不加任何额外标记和文字，一眼就知道上回定的是哪。重新点站或切模式，绿圈照常跟着走。",
+ "notes": "修一个真 bug：上次选的那站绿圈还原回来之后，再点同一个站会被当成“已经是候车站”直接忽略，提醒开关没开、后台也没守护，所以不响。现在点它就会直接开启提醒（开关变绿，提示“已开启到站提醒”）。",
  "updated": "2026-12-19",
  "force": true
 }
