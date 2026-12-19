@@ -1,8 +1,8 @@
 {
- "code": 418,
- "name": "8.51.3",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.51.3.apk",
+ "code": 419,
+ "name": "8.51.4",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.51.4.apk",
  "size": 27595951,
- "notes": "区间车、巡游公交的处理：车来了数据源里没有「3路区间」这种独立线路，命中不到就自动退回主线「3路」，按主线车辆显示并在轨道提示里注明「区间车：按 3路 主线车辆参考」；巡游/观光公交数据源完全没收录，直接提示「巡游公交暂未收录实时数据」，不再一直显示正在获取。同时修掉查询失败时顶部仍挂着「正在获取站点与实时车辆…」不收尾的问题。",
+ "notes": "小组件右上角天气图标不再按皮肤染成纯色剪影：原来会被刷成该皮肤的强调色（比如丁香花巷的紫云紫太阳），套在别的底色上就像「别的主题的图标」。现在方形、宽版、中号三套组件都保持原来的彩色天气图标，压任何底色都清楚，也不会串主题。",
  "updated": "2026-12-19"
 }
