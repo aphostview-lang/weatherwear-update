@@ -1,8 +1,8 @@
 {
- "code": 425,
- "name": "8.52.5",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.52.5.apk",
- "size": 27595951,
- "notes": "你读题读对了：以前选「默认·不启用」等于完全不启用主题，节日也不会出现。现在改成「默认」也会在节日那几天自动换上、过完自动回默认。同时把重复的「跟随节日自动」那一项从列表撤掉（它与默认现在是一回事），老版本停在跟随节日的自动并到默认。",
+ "code": 426,
+ "name": "8.53.0",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.53.0.apk",
+ "size": 27743473,
+ "notes": "新增 5·29 纪念日语音：每年 5 月 29 日早上 5:29，先轻震一下，然后手机自带播报念「今天是五月二十九日。第 N 年。家里人都记着这一天。」底下垫 18 秒极轻钢琴（音量两成）。第几年从 2024 算第一年，2026 是第三年，之后每年自动加一，不用再改。通知栏同时留一条「5·29 · 第N年」。设置「提醒与播报」里有开关和试听。",
  "updated": "2026-12-19"
 }
