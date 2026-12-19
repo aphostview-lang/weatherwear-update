@@ -1,8 +1,8 @@
 {
- "code": 416,
- "name": "8.51.1",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.51.1.apk",
- "size": 27595874,
- "notes": "修掉天气图标背后那块淡色方块：原来太阳的动态光晕按 1.75 倍绘制，超出图标自身范围后被控件边界硬切成一个方框。现在光晕收进图标内、边缘自然渐隐，太阳周围干净通透（晴、夜里月亮、雷暴闪光都一并处理）。其余不变：语音包增量更新、全线路同款女声、播报格式照旧。",
+ "code": 417,
+ "name": "8.51.2",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.51.2.apk",
+ "size": 27595951,
+ "notes": "小组件的底色和文字颜色现在严格绑定同一套皮肤：套上皮肤时用皮肤底图＋皮肤字色；万一皮肤没贴上，底色和字色一起退回默认（绿底配白字），不会再出现「绿底＋丁香花巷的深紫字」这种两套主题拼在一起的情况。三套组件（方形/宽版/中号）一起修。",
  "updated": "2026-12-19"
 }
