@@ -1,8 +1,8 @@
 {
- "code": 424,
- "name": "8.52.4",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.52.4.apk",
+ "code": 425,
+ "name": "8.52.5",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.52.5.apk",
  "size": 27595951,
- "notes": "按你的意思把「节日主题试穿」这个功能键整个撤掉了：设置页和主题列表里都不再有它，八套节日款也不进列表。节日当天自动换上、过完自动回默认这套内置逻辑照旧：元旦 1/1–1/3、春节 除夕–初二、元宵 十四–十五、端午 初四–初五、七夕 七月初七、中秋 十四–十五、国庆 10/1–10/3、纪念 5/29。",
+ "notes": "你读题读对了：以前选「默认·不启用」等于完全不启用主题，节日也不会出现。现在改成「默认」也会在节日那几天自动换上、过完自动回默认。同时把重复的「跟随节日自动」那一项从列表撤掉（它与默认现在是一回事），老版本停在跟随节日的自动并到默认。",
  "updated": "2026-12-19"
 }
