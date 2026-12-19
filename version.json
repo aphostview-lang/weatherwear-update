@@ -1,9 +1,9 @@
 {
- "code": 449,
- "name": "8.59.5",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.59.5.apk",
+ "code": 450,
+ "name": "8.60.0",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.60.0.apk",
  "size": 31032444,
- "notes": "修外省播报念错地方：切到榆次区这类外省地区后，语音播报原来还念手机定位的“城中区（西宁）”，片头偶尔还蹦“西宁城投提醒您”。现在播报的地名跟着你选的地区走，外省不念西宁那条片头，外省地名也用内置女声念（不依赖手机语音）。",
+ "notes": "设置页重做：换成新版安卓那种卡片列表——22dp 大圆角、半透磨砂底、点一下有波纹；每组标题前加小圆图标；开关改成圆角胶囊，拨动有滑动动画；行高和字号重排，一行一件事。分组也从 6 组重划成 7 组：地区与天气、提醒、声音与播报、外观与皮肤、显示与动效、权限与后台、数据与诊断、关于与支持。",
  "updated": "2026-12-19",
  "force": true
 }
