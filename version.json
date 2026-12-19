@@ -1,8 +1,8 @@
 {
- "code": 419,
- "name": "8.51.4",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.51.4.apk",
+ "code": 420,
+ "name": "8.52.0",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.52.0.apk",
  "size": 27595951,
- "notes": "小组件右上角天气图标不再按皮肤染成纯色剪影：原来会被刷成该皮肤的强调色（比如丁香花巷的紫云紫太阳），套在别的底色上就像「别的主题的图标」。现在方形、宽版、中号三套组件都保持原来的彩色天气图标，压任何底色都清楚，也不会串主题。",
+ "notes": "配色提鲜：所有皮肤卡片的不透明度抬高约四成（不再是灰雾感的玻璃），强调色饱和度 +18%、亮度 +6%；默认主题的墨绿底换成更鲜的青绿，卡片底也一起变实。小组件天气图标放大一档（方形 30→40dp、宽版 26→34dp、中号 22→28dp），日期／节气行让出了图标位置不会被压。",
  "updated": "2026-12-19"
 }
