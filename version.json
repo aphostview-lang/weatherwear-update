@@ -1,9 +1,9 @@
 {
-  "code": 463,
-  "name": "8.64.4",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.64.4.apk",
+  "code": 464,
+  "name": "8.64.5",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.64.5.apk",
   "size": 31049361,
-  "notes": "① 把我加的白描边全部撤掉：顶部城市名、实时更新、天气、温度范围、下拉刷新，以及左栏六项指标，都不再有白色柔光/描边，也不再有任何额外阴影。② 浅色皮肤的字是皮肤自带的深墨色，压在天空、花墙上本来就清楚；深色皮肤仍是白字。③ 皮肤名牌保持原来的横牌、原位。这一版只做减法，没有动布局和卡片。",
+  "notes": "① 皮肤名牌竖起来了：整块牌子原地转 90 度，长宽高一个数都没改——原来 129×32 的横牌，现在 32×129 站着。② 因为是整体旋转，不是重新排版，各皮肤的装饰（灯笼、春联、旗子、月亮、星子、经幡、瓷片）和文字都保持原样，不会变形，也不会再出现白底白字。③ 位置贴右边缘、留 14dp，不在人物头顶正中；上沿在三枚圆钮下面。",
   "updated": "2026-12-19",
   "force": true
 }
