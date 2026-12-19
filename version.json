@@ -1,8 +1,8 @@
 {
- "code": 435,
- "name": "8.56.0",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.56.0.apk",
+ "code": 436,
+ "name": "8.56.1",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.56.1.apk",
  "size": 27747721,
- "notes": "到站提醒开关配色 8.56.0：公交候车弹窗右上角「到站提醒」开关之前没套配色，深色卡片上开和关都是灰的。现在关=浅灰滑块+深灰轨+淡白字，开=白滑块+亮绿轨+绿字，一眼能看出状态。其余功能不变。",
+ "notes": "强提醒开关 8.56.1：设置页「公交到站强提醒」这一行右侧加了开关，和候车弹窗里的「到站提醒」双向同步：这里打开就续上上次守护的线路/站点，弹窗里打开这里也会变绿；关掉即停止后台守护。后台守护方式没变，仍是前台服务+高优先级通知，强提醒照旧。",
  "updated": "2026-12-19"
 }
