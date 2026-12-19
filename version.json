@@ -1,8 +1,8 @@
 {
- "code": 427,
- "name": "8.53.1",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.53.1.apk",
+ "code": 428,
+ "name": "8.53.2",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.53.2.apk",
  "size": 27743473,
- "notes": "设置里的「5·29」开关和试听两行按你的意思撤掉了。这条提醒现在恒定开启，每年 5 月 29 日 05:29 自己震一下、念一句、留一条通知，不需要任何设置。",
+ "notes": "第二屏（出行天气建议）背景改成跟着首页那张天气天空走：晴天的暖橙+褐两层遮罩原来压到 40%/59%，把蓝天全盖成了干土色，现在减到 10%/18%，天空透出来；雪、雨、霾、风也一起减薄，夜里保留暗。抓不到首页快照时按当天天气画一片同色系天空兜底，不会再是一块土褐。",
  "updated": "2026-12-19"
 }
