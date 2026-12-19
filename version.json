@@ -1,8 +1,8 @@
 {
- "code": 428,
- "name": "8.53.2",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.53.2.apk",
- "size": 27743473,
- "notes": "第二屏（出行天气建议）背景改成跟着首页那张天气天空走：晴天的暖橙+褐两层遮罩原来压到 40%/59%，把蓝天全盖成了干土色，现在减到 10%/18%，天空透出来；雪、雨、霾、风也一起减薄，夜里保留暗。抓不到首页快照时按当天天气画一片同色系天空兜底，不会再是一块土褐。",
+ "code": 429,
+ "name": "8.54.0",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.54.0.apk",
+ "size": 27747721,
+ "notes": "首页大温度右边那块空天里加上「海拔牌」（方案 A）：山形线标 + 海拔大字 + 地点 + 点一下重测。默认主题是云雾白玻璃；切到任何皮肤（雪豹花海 / 丁香花巷 / 红墙经幡 / 青海湖，以及元旦到国庆和 5·29 纪念等节日款）时，牌子的底色、描边、字色、图标色都取该皮肤自己的配色，不会串色。海拔优先用定位实测值，没有时用天气接口的地形海拔兜底。",
  "updated": "2026-12-19"
 }
