@@ -1,9 +1,9 @@
 {
- "code": 438,
- "name": "8.57.1",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.57.1.apk",
+ "code": 439,
+ "name": "8.58.0",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.58.0.apk",
  "size": 27751817,
- "notes": "关掉就真不报站 8.57.1：修了「到站提醒关掉后还会播报」的三个原因——撤闹钟时用的广播和排闹钟时的对不上，系统闹钟撤不掉；闹钟到点不检查开关，直接把服务又拉起来并把开关写回「已开启」；服务被系统重启时不看开关就接着跑。现在关了就是关了，常驻通知和小条组件也一起收掉。",
+ "notes": "记得上次提醒的站 8.58.0：候车弹窗的轨道上，这次选的上车站还是绿色实心；上一次提醒过的站用淡黄虚圈标出来，杀后台再打开也还在，一眼知道上回定的是哪。重新选站，新选的照样是绿色。",
  "updated": "2026-12-19",
  "force": true
 }
