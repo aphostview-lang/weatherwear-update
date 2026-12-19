@@ -1,8 +1,8 @@
 {
- "code": 417,
- "name": "8.51.2",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.51.2.apk",
+ "code": 418,
+ "name": "8.51.3",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.51.3.apk",
  "size": 27595951,
- "notes": "小组件的底色和文字颜色现在严格绑定同一套皮肤：套上皮肤时用皮肤底图＋皮肤字色；万一皮肤没贴上，底色和字色一起退回默认（绿底配白字），不会再出现「绿底＋丁香花巷的深紫字」这种两套主题拼在一起的情况。三套组件（方形/宽版/中号）一起修。",
+ "notes": "区间车、巡游公交的处理：车来了数据源里没有「3路区间」这种独立线路，命中不到就自动退回主线「3路」，按主线车辆显示并在轨道提示里注明「区间车：按 3路 主线车辆参考」；巡游/观光公交数据源完全没收录，直接提示「巡游公交暂未收录实时数据」，不再一直显示正在获取。同时修掉查询失败时顶部仍挂着「正在获取站点与实时车辆…」不收尾的问题。",
  "updated": "2026-12-19"
 }
