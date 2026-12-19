@@ -1,9 +1,9 @@
 {
-  "code": 481,
-  "name": "8.71.0",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.71.0.apk",
+  "code": 482,
+  "name": "8.71.1",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.71.1.apk",
   "size": 31431952,
-  "notes": "① 成图左下角重排：删掉重复的「陈广PHOTO」那一行（左上水印已经有品牌了），也删掉那根压字的竖线；字体换成 App 同一套 HarmonySans，靠字号和灰度分层——「-20°」放大、「晴」跟在旁边做小字，地点日期中灰，穿衣档和体感更淡。② 详情页右上角加了一枚相机圆钮（在城市和设置中间，同款磨砂底），点一下直接进拍摄页，不用再滑到底部找「拍一张」。",
+  "notes": "① 去掉详情页的「今日一句」模块（连标题带那句短句整块撤掉，下面直接接拍一张）。② 拍照钮从顶部那排里挪出来，单独放在「设置」正下方——四枚并排会把右上角挤窄，地名长的时候会被挡，现在上面还是原来三枚（预警/城市/设置），相机钮在设置下面竖着排。",
   "updated": "2026-12-20",
   "force": true
 }
