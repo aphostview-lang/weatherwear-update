@@ -1,1 +1,8 @@
-{"code": 414, "name": "8.50.1", "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.50.1.apk", "size": 27591778, "notes": "全链路只有一位女声（和 48 路同一位克隆女声）：上车到站、下车提醒都用同一套内置片段。下车＝片头＋下一站＋站名＋请带好随身物品准备下车；到站＝片头＋XX路公交车，即将进站＋站名＋请准备上车。补上最后一道口子：万一遇到表里没有的新站名，也不再跳成别的女声。", "updated": "2026-12-19"}
+{
+ "code": 415,
+ "name": "8.51.0",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.51.0.apk",
+ "size": 27595874,
+ "notes": "公交播报语音包（增量更新）：站名改名、新增站、新线路的播报片段以后放在服务器上，APP 每 12 小时自动比对一次，有新片段就静默下载，播报时远程片段优先、内置片段兜底——所以以后改站名不用再装新包。音色不变，仍是和 48 路同一位克隆女声，播报格式也不变：片头（…提醒您）→ XX路公交车，即将进站 → 站名 → 请准备上车。设置页新增「公交语音包」一行，可看当前版本与条数，点一下可手动检查。",
+ "updated": "2026-12-19"
+}
