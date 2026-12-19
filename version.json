@@ -1,9 +1,9 @@
 {
- "code": 455,
- "name": "8.62.0",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.62.0.apk",
- "size": 31045265,
- "notes": "全主题看得清：默认主题的卡片从 40% 白玻璃改成深墨实底、字给纯白；七套节日款、纪念款卡片提到 80% 并把亮彩色压暗，卡通四套改成 92% 奶白实卡配深字，字一律不透明；逐小时条、主天气图标也换了衬底；13 套主题对比度全部实测 ≥4.5:1。",
- "updated": "2026-12-19",
- "force": true
+  "code": 456,
+  "name": "8.62.1",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.62.1.apk",
+  "size": 31045265,
+  "notes": "① 修掉主题皮肤下文字的残影/眩晕：换肤前按白字加的 35% 黑投影，换成深字后还在，现在整页换肤时一并清掉（只有压在照片上的顶部大温度、城市名保留窄投影）。② 卡片不再透底：浅色皮肤卡片从 92% 提到 100% 不透明，深色皮肤从 80% 提到 85%，底图人物不再从字缝里冒出来。③ 逐小时图标 24→28dp、日期字 9→10.5sp 并提色，'现在'那一列不再是一块脏灰。④ 主天气图标外的衬底收小收淡，云和太阳画得更大。⑤ 小字号不再套粗体，11~12sp 的中文不再糊成一块。",
+  "updated": "2026-12-19",
+  "force": true
 }
