@@ -1,9 +1,9 @@
 {
-  "code": 461,
-  "name": "8.64.2",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.64.2.apk",
+  "code": 462,
+  "name": "8.64.3",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.64.3.apk",
   "size": 31049361,
-  "notes": "① 修雪豹花海（以及丁香、红墙、青海湖这几套浅色皮肤）字看不清的问题：上一版把指标栏一刀切成白字，深墨底没问题，但浅色皮肤的左栏是亮灰城市和雪山，白字直接糊掉。现在按皮肤分两路——浅底皮肤保留深墨字、外面罩一层白柔光（等于印刷描边）；深底皮肤仍用白字加黑投影。② 顶部城市名、实时更新、天气、温度范围、下拉刷新这几行在浅底皮肤下也补了白柔光，压天空和花墙都立得住。",
+  "notes": "① 皮肤名牌退回原来的横牌，位置也回到人物头顶原位。② 竖条里字看不见的原因找到了：白瓷底上跟着横牌取了白色字，白字压白底。（这一处代码已改成深墨字，以后想再试竖排不会重犯。）③ 上一版指标栏按皮肤分两路的改动保留：浅色皮肤深墨字加白柔光，深色皮肤白字加黑投影。",
   "updated": "2026-12-19",
   "force": true
 }
