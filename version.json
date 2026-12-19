@@ -1,8 +1,8 @@
 {
- "code": 430,
- "name": "8.54.1",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.54.1.apk",
+ "code": 431,
+ "name": "8.54.2",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.54.2.apk",
  "size": 27747721,
- "notes": "海拔牌上的「重测」现在是真测：点一下会重新要一个新位置点（最多等 9 秒），拿到带海拔的新坐标就把数字换掉，室内没有定位海拔时用天气接口的地形海拔兜底；不再只是把缓存里的数字再显示一遍。",
+ "notes": "海拔牌修正两处：① 地点判定改成 GPS 优先，不再被基站/WiFi 定位带偏（之前会把你判到城西区），重测时会顺手把区县重查一遍；② 点海拔牌不再叠主题环境音。另外 GPS 海拔和地形海拔差得太离谱时改用地形海拔，读数不再飘到 2424。",
  "updated": "2026-12-19"
 }
