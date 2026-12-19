@@ -1,8 +1,8 @@
 {
- "code": 423,
- "name": "8.52.3",
- "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.52.3.apk",
+ "code": 424,
+ "name": "8.52.4",
+ "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/WeatherWear-8.52.4.apk",
  "size": 27595951,
- "notes": "新增「节日主题试穿」开关（设置页和主题列表两处都能开）：打开后元旦到国庆加 5·29 纪念共八套节日款会全部列进主题列表，点一下就能套上看效果；关掉就退回节日自动。顺手把主题列表里「默认」「跟随节日」那两块空灰方块换成了天空渐变缩略图。",
+ "notes": "按你的意思把「节日主题试穿」这个功能键整个撤掉了：设置页和主题列表里都不再有它，八套节日款也不进列表。节日当天自动换上、过完自动回默认这套内置逻辑照旧：元旦 1/1–1/3、春节 除夕–初二、元宵 十四–十五、端午 初四–初五、七夕 七月初七、中秋 十四–十五、国庆 10/1–10/3、纪念 5/29。",
  "updated": "2026-12-19"
 }
