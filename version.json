@@ -1,1 +1,1 @@
-{"code":539,"name":"9.4.12","apk":"https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.12.apk","size":34898746,"notes":"设置页字号缩回系统默认大小、压缩行高间距；去掉设置页顶部多余的说明副标题","updated":"2026-12-20","force":true}
+{"code":540,"name":"9.4.13","apk":"https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.13.apk","size":34912531,"notes":"重大节日自动换桌面图标（春节/元宵/端午/中秋/国庆/元旦），节后自动恢复普通图标；第二屏沿用系统默认字体","updated":"2026-12-20","force":true}
