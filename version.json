@@ -1,1 +1,1 @@
-{"code":540,"name":"9.4.13","apk":"https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.13.apk","size":34912531,"notes":"重大节日自动换桌面图标（春节/元宵/端午/中秋/国庆/元旦），节后自动恢复普通图标；第二屏沿用系统默认字体","updated":"2026-12-20","force":true}
+{"code":541,"name":"9.4.14","apk":"https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.14.apk","size":34917144,"notes":"节日图标改为保留原蓝底云朵太阳LOGO，只在边角加节日小装饰（灯笼/汤圆/粽子/玉兔/金星/烟花），自动切换逻辑不变","updated":"2026-12-20","force":true}
