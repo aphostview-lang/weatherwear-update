@@ -1,10 +1,10 @@
 {
- "code": 171,
- "name": "2.1.4",
- "apk": "Bus-2.1.4.enc",
- "size": 18507883,
- "enc": true,
+ "code": 172,
+ "name": "2.1.5",
+ "apk": "https://gh-proxy.com/https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/QbZ2aweuESWNr1eoyZci17TCAYds/Bus-2.1.5.apk",
+ "size": 18507867,
+ "enc": false,
  "force": true,
- "notes": "① 以后发新版会直接强制更新，不用再手动拿安装包；\n② 打开 App 先显示上次数据，秒开；\n③ 更新下载断了能接着下。",
- "updated": "2026-12-20 10:27:38"
+ "notes": "① 下载器加了备用镜像，断了能接着下；\n② 以后发版直接强制更新，不用再手动拿包。",
+ "updated": "2026-12-20 10:33:03"
 }
