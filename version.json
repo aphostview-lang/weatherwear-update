@@ -1,9 +1,9 @@
 {
-  "code": 510,
-  "name": "9.2.1",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.2.1.apk",
-  "size": 34640418,
-  "notes": "v9.2.1「一扇窗 · 玻璃」：布局一个像素没动，只在照片上压了一层玻璃。晴天是干净玻璃，几枚淡指纹加一道太阳斜光；下雨是雨珠挂住往下爬、拖出细水痕；下雪沿四周结霜；起雾整片发白，手指划过去能擦开一道缝看外面。设置里加了「玻璃预览」，晴天也能先试雨珠、结霜、起雾。所有主题皮肤（含中秋月满、西宁系列、纪念款）原样保留，节日照旧自动换。",
+  "code": 511,
+  "name": "9.2.2",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.2.2.apk",
+  "size": 34636322,
+  "notes": "v9.2.2：按你的要求整体退回做青海湖照片之前的样子。青海实景照片、七张按天气换图、六段光、玻璃层全部撤掉，背景回到原来程序画的渐变天空（白天/清晨/黄昏/夜里四色），其余一切照旧：人物、穿搭、卡片、公交、语音都在。设置里那两行预览也一并去掉了。",
   "updated": "2026-12-20",
   "force": true
 }
