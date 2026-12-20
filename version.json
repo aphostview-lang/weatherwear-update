@@ -1,9 +1,9 @@
 {
-  "code": 525,
-  "name": "9.3.8",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.8.apk",
+  "code": 526,
+  "name": "9.3.9",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.9.apk",
   "size": 34911034,
-  "notes": "v9.3.8：① 小电视右下角加了一个小喇叭（和左下角台标对称），默认静音；点一下小喇叭开声，再点一下又静音，点喇叭不会换台，天气播报/公交报站时照旧自动让路；② 未来7天的天气图标放大了一点（17→22），行距相应微调，看着更清楚。",
+  "notes": "v9.3.9：地震速报卡和小电视左边缘对齐「逐小时」卡片，并再拉宽一档（198→214dp，电视按16:9同步变高到约120dp），右边停在人物脸旁不挡人。",
   "updated": "2026-12-20",
   "force": true
 }
