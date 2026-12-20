@@ -1,9 +1,9 @@
 {
-  "code": 520,
-  "name": "9.3.3",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.3.apk",
+  "code": 521,
+  "name": "9.3.4",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.4.apk",
   "size": 34906787,
-  "notes": "v9.3.3：① 修好小电视绿屏/花屏——之前画面发绿是央视网直播流自带加密，普通播放器解不开；现在改成直接走央视网自己的直播页面来放，由它自己解密出正常画面，页面上多余的东西全部藏掉，只留视频画面铺满整块小电视，圆角无边框不变；② 换台仍是轻点一下：央视新闻 → 科教 → 纪录；自动播放、播报时自动静音、滚出屏幕自动停；③ 顺便屏蔽了官方网页里的 P2P 上传脚本，不会拿你的流量往外传。",
+  "notes": "v9.3.4：修 9.3.3 小电视里露出「科教频道直播」网页标题和半个白框的问题（上次隐藏网页的脚本里有个拼接小错没生效）；现在网页上的标题、侧栏、按钮全部藏干净，只留视频画面铺满整块圆角小电视，三个台正常出画、轻点换台不变。",
   "updated": "2026-12-20",
   "force": true
 }
