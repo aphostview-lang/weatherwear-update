@@ -1,9 +1,9 @@
 {
-  "code": 528,
-  "name": "9.4.1",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.1.apk",
+  "code": 529,
+  "name": "9.4.2",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.2.apk",
   "size": 34911034,
-  "notes": "v9.4.1：修上一版地震卡/小电视左边被裁成直边的问题——改成整列一起对齐到逐小时卡片的左边线（不再用负边距），左右两侧圆角都完整，宽度186dp、不碰肩膀，城市名/温度等文字位置保持原样。",
+  "notes": "v9.4.2：按你画的红竖线，地震速报卡和小电视再拉宽到207dp（右边缘正好到竖线位置、不碰人），小电视按16:9同步变高到116dp；左边缘仍和逐小时卡片对齐，四角圆角完整。",
   "updated": "2026-12-20",
   "force": true
 }
