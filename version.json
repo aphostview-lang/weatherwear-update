@@ -1,0 +1,9 @@
+{
+  "code": 502,
+  "name": "8.91.0",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-8.91.0.apk",
+  "size": 31461012,
+  "notes": "① 把更新通道搬到了只有本 App 知道的专属地址，旧的公开链接全部停用（过渡版，装上后照旧在 App 里点更新）；② 其余不变。",
+  "updated": "2026-12-20",
+  "force": true
+}
