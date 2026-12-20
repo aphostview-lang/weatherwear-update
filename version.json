@@ -1,9 +1,9 @@
 {
-  "code": 517,
-  "name": "9.3.0",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.0.apk",
+  "code": 518,
+  "name": "9.3.1",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.1.apk",
   "size": 34779748,
-  "notes": "v9.3.0：① 天气音效（雨声、鸟叫、风声等）整体再压低一截，只当窗外一点点声；② 首页右上那块空地里加了一台无边框小电视，放央视新闻/科教/纪录，轻点一下换台；③ 限定款、卡通款的名牌不会被小电视挡住，会自动往下让；④ 往上滑页面时小电视跟着按钮一起淡出并暂停，回来再接着放。",
+  "notes": "v9.3.1：修小电视绿屏——换了出画面的方式（改用系统播放器同款的画面层），其他都没动。",
   "updated": "2026-12-20",
   "force": true
 }
