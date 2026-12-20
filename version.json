@@ -1,9 +1,9 @@
 {
-  "code": 515,
-  "name": "9.2.6",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.2.6.apk",
+  "code": 516,
+  "name": "9.2.7",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.2.7.apk",
   "size": 34775652,
-  "notes": "v9.2.6：太阳图标换回原来那个（会转、带小星星），只保留去掉外面圆环这一条。9.2.5 的环境声（一阵一阵、淡入淡出、霾的闷风声）都在，没动。",
+  "notes": "v9.2.7：修皮肤点击音（限定款、卡通款）不出声的问题——点击音改走媒体声道，手机静音/关触摸提示音也不受影响；音量调回 0.42，不会被雨声风声盖住。其他没动。",
   "updated": "2026-12-20",
   "force": true
 }
