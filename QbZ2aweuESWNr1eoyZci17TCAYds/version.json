@@ -1,10 +1,10 @@
 {
- "code": 173,
- "name": "2.2.0",
- "apk": "https://gh-proxy.com/https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/QbZ2aweuESWNr1eoyZci17TCAYds/Bus-2.2.0.apk",
- "size": 18540748,
- "enc": false,
+ "code": 174,
+ "name": "2.2.1",
+ "apk": "Bus-2.2.1.enc",
+ "size": 18540764,
+ "enc": true,
  "force": true,
- "notes": "① 首页轮播第一张就是「央视新闻 · 直播」，点一下看 CCTV-13；\n② 用央视网官方直播页，频道不会错；\n③ 轮播里点空白处仍是暂停/继续。",
- "updated": "2026-12-20 10:50:23"
+ "notes": "① 点开央视新闻那条，进去就自动开播，不用再点播放键；\n② 页面里的全屏按钮也能用了。",
+ "updated": "2026-12-20 10:57:25"
 }
