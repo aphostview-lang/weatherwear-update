@@ -1,9 +1,9 @@
 {
-  "code": 534,
-  "name": "9.4.7",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.7.apk",
+  "code": 535,
+  "name": "9.4.8",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.8.apk",
   "size": 34898746,
-  "notes": "v9.4.7：照 ColorOS 16 天气的做法改卡片——卡片本身不再刷成蓝色，只留一层 10%~16% 透白玻璃+亮白细边+24dp 大圆角，蓝色是背后天空透出来的（阴天自然偏灰、夜里自然偏深）；底部背景改成压深蔚蓝，白字更清楚。",
+  "notes": "v9.4.8：首页那个央视小电视整个去掉了，不再加载网页、也不占位置；地震速报卡和其余布局保持原样。",
   "updated": "2026-12-20",
   "force": true
 }
