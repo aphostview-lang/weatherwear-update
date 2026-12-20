@@ -1,9 +1,9 @@
 {
-  "code": 512,
-  "name": "9.2.3",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.2.3.apk",
+  "code": 513,
+  "name": "9.2.4",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.2.4.apk",
   "size": 34636322,
-  "notes": "v9.2.3：换了白天那张天空——原来上半截一片纯蓝，现在堆满了大朵白云，右上角一道阳光从云后透下来。其他都没动。",
+  "notes": "v9.2.4：白天换回原来那张天空，其余和 9.2.2 一样。",
   "updated": "2026-12-20",
   "force": true
 }
