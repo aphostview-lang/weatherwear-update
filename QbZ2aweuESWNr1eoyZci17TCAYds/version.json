@@ -1,9 +1,10 @@
 {
-  "code": 168,
-  "name": "2.1.1",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/QbZ2aweuESWNr1eoyZci17TCAYds/Bus-2.1.1.apk",
-  "size": 18507867,
-  "notes": "① 更新地址换成了一个新的私密目录，旧的已经封掉；\n② 功能与 2.1.0 一样：首页天气、通勤模式、到站分档提醒、线路库一键更新。",
-  "updated": "2026-12-20",
-  "force": false
+ "code": 169,
+ "name": "2.1.2",
+ "apk": "Bus-2.1.2.enc",
+ "size": 18507883,
+ "enc": true,
+ "force": false,
+ "notes": "1. 更新包改为加密存放，外人拿到链接也装不了；2. 其它同 2.1.1。",
+ "updated": "2026-12-20 10:03:46"
 }
