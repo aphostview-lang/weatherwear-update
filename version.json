@@ -1,1 +1,1 @@
-{"code":544,"name":"9.4.17","apk":"https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.17.apk","size":35061063,"notes":"公交道路轨道去掉左右两个箭头，轨道拉满整行并收紧首尾留白，一屏能看到更多站点，左右滑动查看其余站点","updated":"2026-12-20","force":true}
+{"code":545,"name":"9.4.18","apk":"https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.18.apk","size":35061063,"notes":"修复设置页点菜单时弹出超大圆形波纹盖住页面的问题：改为仅限菜单行范围内的轻微矩形按压反馈","updated":"2026-12-20","force":true}
