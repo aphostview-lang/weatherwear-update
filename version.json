@@ -1,9 +1,9 @@
 {
-  "code": 516,
-  "name": "9.2.7",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.2.7.apk",
-  "size": 34775652,
-  "notes": "v9.2.7：修皮肤点击音（限定款、卡通款）不出声的问题——点击音改走媒体声道，手机静音/关触摸提示音也不受影响；音量调回 0.42，不会被雨声风声盖住。其他没动。",
+  "code": 517,
+  "name": "9.3.0",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.0.apk",
+  "size": 34779748,
+  "notes": "v9.3.0：① 天气音效（雨声、鸟叫、风声等）整体再压低一截，只当窗外一点点声；② 首页右上那块空地里加了一台无边框小电视，放央视新闻/科教/纪录，轻点一下换台；③ 限定款、卡通款的名牌不会被小电视挡住，会自动往下让；④ 往上滑页面时小电视跟着按钮一起淡出并暂停，回来再接着放。",
   "updated": "2026-12-20",
   "force": true
 }
