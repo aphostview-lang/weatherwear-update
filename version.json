@@ -1,10 +1,9 @@
 {
-  "code": 507,
-  "name": "9.1.0",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.1.0.apk",
+  "code": 508,
+  "name": "9.1.1",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.1.1.apk",
   "size": 34636322,
-  "notes": "v9.1.0「一扇窗」重做：不再按天气换 7 张不同地方的照片，改成固定机位——同一座雪山、同一片湖、同一段草坡，按真实日出日落分成六段光：夜里银河、日出日照金山、上午通透、正午湛蓝、黄金时刻落日、日落后蓝调。跨时段 1.1 秒交叉淡入，不硬切。天气只在同一张图上加灰加暗加雨雪，不再换图。环境声、播报、公交、皮肤都照旧。",
-  "size_note": "",
+  "notes": "v9.1.1：设置里新加「背景预览 · 六段光」，点一下切一段——夜里银河、日出金山、上午晴空、正午湛蓝、黄金时刻、日落后蓝调，不用等到那个钟点就能先看。最后一下回到「跟着真实时间走」。",
   "updated": "2026-12-20",
   "force": true
 }
