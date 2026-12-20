@@ -1,9 +1,9 @@
 {
-  "code": 508,
-  "name": "9.1.1",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.1.1.apk",
+  "code": 509,
+  "name": "9.2.0",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.2.0.apk",
   "size": 34636322,
-  "notes": "v9.1.1：设置里新加「背景预览 · 六段光」，点一下切一段——夜里银河、日出金山、上午晴空、正午湛蓝、黄金时刻、日落后蓝调，不用等到那个钟点就能先看。最后一下回到「跟着真实时间走」。",
+  "notes": "v9.2.0「一扇窗 · 玻璃」：布局一个像素没动，只在照片上压了一层玻璃。晴天是一块干净玻璃，只有几枚淡指纹和一道太阳斜光；下雨是雨珠挂住往下爬、拖出细水痕；下雪沿四周结霜；起雾整片发白，手指在屏幕上划过去能擦开一道缝看外面。所有主题皮肤（含中秋月满、西宁系列、纪念款）全部原样保留，节日照旧自动换。",
   "updated": "2026-12-20",
   "force": true
 }
