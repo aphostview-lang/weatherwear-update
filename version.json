@@ -1,9 +1,9 @@
 {
-  "code": 518,
-  "name": "9.3.1",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.1.apk",
-  "size": 34779748,
-  "notes": "v9.3.1：修小电视绿屏——换了出画面的方式（改用系统播放器同款的画面层），其他都没动。",
+  "code": 519,
+  "name": "9.3.2",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.2.apk",
+  "size": 34906787,
+  "notes": "v9.3.2：① 小电视绿屏换了一套出画面的办法（改用网页视频那套播放，不再走会吐绿帧的系统通路）；② 海拔牌和小电视换了位置——小电视挪到左边地震速报卡下面，长度和地震速报卡一模一样；海拔牌挪到右边原来电视的位置，限定款/卡通款会自动让开名牌。",
   "updated": "2026-12-20",
   "force": true
 }
