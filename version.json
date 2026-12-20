@@ -1,9 +1,9 @@
 {
-  "code": 535,
-  "name": "9.4.8",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.8.apk",
+  "code": 536,
+  "name": "9.4.9",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.9.apk",
   "size": 34898746,
-  "notes": "v9.4.8：首页那个央视小电视整个去掉了，不再加载网页、也不占位置；地震速报卡和其余布局保持原样。",
+  "notes": "v9.4.9：修复在「逐小时」卡片里往左滑快一点会误跳到第二屏的问题——现在从逐小时卡片起手的横滑只滚小时列表，不再切屏；顺手修了检查更新时国内镜像缓存旧版本、要多等一分钟才看到新版的问题；另外全量排查了一遍页面和后台逻辑。",
   "updated": "2026-12-20",
   "force": true
 }
