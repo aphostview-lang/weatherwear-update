@@ -1,9 +1,9 @@
 {
-  "code": 513,
-  "name": "9.2.4",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.2.4.apk",
-  "size": 34636322,
-  "notes": "v9.2.4：白天换回原来那张天空，其余和 9.2.2 一样。",
+  "code": 514,
+  "name": "9.2.5",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.2.5.apk",
+  "size": 34841188,
+  "notes": "v9.2.5：① 晴天太阳换了：去掉了外面那圈圆环和旁边的小星星，换成写实太阳（白亮核心+金色日冕+放射光）。② 环境声改成一阵一阵：进详情页淡入，响一会儿自己淡出，歇一会儿再淡入——鸟叫只叫几声就停。③ 霾、雾新增专属的闷风声。",
   "updated": "2026-12-20",
   "force": true
 }
