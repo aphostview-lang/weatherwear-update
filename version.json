@@ -1,9 +1,9 @@
 {
-  "code": 522,
-  "name": "9.3.5",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.5.apk",
+  "code": 523,
+  "name": "9.3.6",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.6.apk",
   "size": 34906787,
-  "notes": "v9.3.5：换台改成丝滑切换——小电视背后开了「双缓冲」：你看这一台的时候，下一台已经提前在后台静音开好、画面已经在动了，轻点一下直接翻过去，不用再等网页加载；加载时用深色底板盖住，央视网页本身不再露出来。三个台轮换顺序不变：央视新闻→科教→纪录。",
+  "notes": "v9.3.6：① 海拔牌整个去掉了——默认皮肤、节日限定、卡通动漫皮肤全部不再显示；② 地震速报卡和小电视一起加宽（约从164加到182），小电视跟着地震卡同步变宽、还是16:9，位置和换台方式不变。",
   "updated": "2026-12-20",
   "force": true
 }
