@@ -1,9 +1,9 @@
 {
-  "code": 523,
-  "name": "9.3.6",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.6.apk",
+  "code": 524,
+  "name": "9.3.7",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.7.apk",
   "size": 34906787,
-  "notes": "v9.3.6：① 海拔牌整个去掉了——默认皮肤、节日限定、卡通动漫皮肤全部不再显示；② 地震速报卡和小电视一起加宽（约从164加到182），小电视跟着地震卡同步变宽、还是16:9，位置和换台方式不变。",
+  "notes": "v9.3.7：地震速报卡和小电视再加宽一档（182→198dp，电视还按16:9同步变高到约111dp），位置、换台、音量避让都不变。",
   "updated": "2026-12-20",
   "force": true
 }
