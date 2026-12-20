@@ -1,9 +1,9 @@
 {
-  "code": 531,
-  "name": "9.4.4",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.4.apk",
+  "code": 532,
+  "name": "9.4.5",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.5.apk",
   "size": 34911034,
-  "notes": "v9.4.4：设置页也改成大字了，字体、字号跟「出行天气建议」第二屏保持一致（标题、分组名、每一行、右侧状态和说明文字都一起放大）。",
+  "notes": "v9.4.5：把鸟叫、虫鸣这些环境音特效关掉了，首页环境声默认关闭，播报时也不再垫鸟叫；想再开可以到 设置 → 声音与播报 → 打开时的环境声 里手动打开。",
   "updated": "2026-12-20",
   "force": true
 }
