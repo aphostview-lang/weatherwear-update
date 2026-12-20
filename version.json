@@ -1,1 +1,1 @@
-{"code":545,"name":"9.4.18","apk":"https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.18.apk","size":35061063,"notes":"修复设置页点菜单时弹出超大圆形波纹盖住页面的问题：改为仅限菜单行范围内的轻微矩形按压反馈","updated":"2026-12-20","force":true}
+{"code":546,"name":"9.4.19","apk":"https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.19.apk","size":35061063,"notes":"分享海报的「陈广PHOTO」水印下移到左上方留白处，并在水印后面加上当天实况天气图标","updated":"2026-12-20","force":true}
