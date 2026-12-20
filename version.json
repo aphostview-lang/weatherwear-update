@@ -1,9 +1,9 @@
 {
-  "code": 504,
-  "name": "9.0.0",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.0.0.apk",
+  "code": 505,
+  "name": "9.0.1",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.0.1.apk",
   "size": 33681528,
-  "notes": "v9.0 大版本「一扇窗」：① 首页背景换成青海实景——晴看青海湖、多云看祁连草原、下雨看湖上雨云、下雪看封冻的湖、起沙看柴达木戈壁、夜里看高原银河、清晨傍晚看湖上日出；② 背景会按真实天气和时段自己换，云和雨雪照旧在画面上走；③ 其余功能和原来一样，数据、皮肤、语音包、公交都不会丢。",
+  "notes": "v9.0「一扇窗」动态版：① 首页背景换成青海实景——晴看青海湖、多云看祁连草原、下雨看湖上雨云、下雪看封冻的湖、起沙看柴达木戈壁、夜里看高原银河、清晨傍晚看湖上日出；② 照片会动：镜头极慢推拉呼吸，云影按风力从右往左飘，晴天水面有波光，夜里星点微微明暗，雨雪云雾照旧在画面上走；③ 其余功能和原来一样，数据、皮肤、语音包、公交都不会丢。",
   "updated": "2026-12-20",
   "force": true
 }
