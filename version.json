@@ -1,9 +1,9 @@
 {
-  "code": 533,
-  "name": "9.4.6",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.6.apk",
+  "code": 534,
+  "name": "9.4.7",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.7.apk",
   "size": 34898746,
-  "notes": "v9.4.6：换了「晴空液态玻璃」新默认背景——蓝天薄云、右上暖阳光斑、淡淡日晕和散景光泡，分白天/清晨/黄昏/夜晚四套；首页卡片改成半透明浅天蓝渐变+亮白细边+大圆角的毛玻璃样式，底色压暗也减淡了，整体更通透。",
+  "notes": "v9.4.7：照 ColorOS 16 天气的做法改卡片——卡片本身不再刷成蓝色，只留一层 10%~16% 透白玻璃+亮白细边+24dp 大圆角，蓝色是背后天空透出来的（阴天自然偏灰、夜里自然偏深）；底部背景改成压深蔚蓝，白字更清楚。",
   "updated": "2026-12-20",
   "force": true
 }
