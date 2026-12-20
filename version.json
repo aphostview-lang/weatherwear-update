@@ -1,1 +1,1 @@
-{"code":542,"name":"9.4.15","apk":"https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.15.apk","size":35147079,"notes":"节日图标按参考样式重做：原蓝底云朵太阳LOGO保留，底部加节日彩带横幅和祝福语（新春快乐/元宵喜乐/端午安康/中秋快乐/欢度国庆/元旦快乐），到期自动切换","updated":"2026-12-20","force":true}
+{"code":543,"name":"9.4.16","apk":"https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.16.apk","size":35061063,"notes":"修复节日图标底部横幅文字被桌面圆角裁切的问题：横幅、祝福语与装饰全部收进自适应图标可见安全区","updated":"2026-12-20","force":true}
