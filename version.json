@@ -1,9 +1,9 @@
 {
-  "code": 529,
-  "name": "9.4.2",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.2.apk",
+  "code": 530,
+  "name": "9.4.3",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.3.apk",
   "size": 34911034,
-  "notes": "v9.4.2：按你画的红竖线，地震速报卡和小电视再拉宽到207dp（右边缘正好到竖线位置、不碰人），小电视按16:9同步变高到116dp；左边缘仍和逐小时卡片对齐，四角圆角完整。",
+  "notes": "v9.4.3：出行天气建议页固定用大字，右上角「标准字/大字」切换已去掉；皮肤列表删掉「西宁·红墙经幡」「青海湖·环湖骑行」两项（之前选中它们的话自动回到默认）。",
   "updated": "2026-12-20",
   "force": true
 }
