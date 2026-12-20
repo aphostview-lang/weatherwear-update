@@ -1,10 +1,10 @@
 {
- "code": 172,
- "name": "2.1.5",
- "apk": "https://gh-proxy.com/https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/QbZ2aweuESWNr1eoyZci17TCAYds/Bus-2.1.5.apk",
- "size": 18507867,
+ "code": 173,
+ "name": "2.2.0",
+ "apk": "https://gh-proxy.com/https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/main/QbZ2aweuESWNr1eoyZci17TCAYds/Bus-2.2.0.apk",
+ "size": 18540748,
  "enc": false,
  "force": true,
- "notes": "① 下载器加了备用镜像，断了能接着下；\n② 以后发版直接强制更新，不用再手动拿包。",
- "updated": "2026-12-20 10:33:03"
+ "notes": "① 首页轮播第一张就是「央视新闻 · 直播」，点一下看 CCTV-13；\n② 用央视网官方直播页，频道不会错；\n③ 轮播里点空白处仍是暂停/继续。",
+ "updated": "2026-12-20 10:50:23"
 }
