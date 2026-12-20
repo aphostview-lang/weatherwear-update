@@ -1,1 +1,1 @@
-{"code":543,"name":"9.4.16","apk":"https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.16.apk","size":35061063,"notes":"修复节日图标底部横幅文字被桌面圆角裁切的问题：横幅、祝福语与装饰全部收进自适应图标可见安全区","updated":"2026-12-20","force":true}
+{"code":544,"name":"9.4.17","apk":"https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.17.apk","size":35061063,"notes":"公交道路轨道去掉左右两个箭头，轨道拉满整行并收紧首尾留白，一屏能看到更多站点，左右滑动查看其余站点","updated":"2026-12-20","force":true}
