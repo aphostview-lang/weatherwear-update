@@ -1,9 +1,9 @@
 {
-  "code": 526,
-  "name": "9.3.9",
-  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.3.9.apk",
+  "code": 527,
+  "name": "9.4.0",
+  "apk": "https://raw.githubusercontent.com/aphostview-lang/weatherwear-update/r-7673ee5596513eef/WeatherWear-9.4.0.apk",
   "size": 34911034,
-  "notes": "v9.3.9：地震速报卡和小电视左边缘对齐「逐小时」卡片，并再拉宽一档（198→214dp，电视按16:9同步变高到约120dp），右边停在人物脸旁不挡人。",
+  "notes": "v9.4.0：修上一版两个毛病——① 地震速报卡和小电视的圆角恢复（上一版往左挪时被父容器把左边裁直了）；② 宽度收回到186dp、高度相应降一点，右边缘不再压到人物肩膀；左边缘仍和「逐小时」卡片对齐。",
   "updated": "2026-12-20",
   "force": true
 }
